@@ -232,4 +232,3 @@
 | [Senior Flutter Engineer (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/5086799101) | The Quality Group GmbH | Germany |  | Dec 22 |
 
 [Back to tech jobs](README.md) · Made with [ATS Jobs Feed](https://apify.com/hyraxdata/ats-jobs-feed)
-
