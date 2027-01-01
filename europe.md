@@ -1,18 +1,19 @@
 # Remote jobs open to Europe
 
-114 jobs posted in the last 7 days in European countries, the EU, EMEA or worldwide. Updated 2026-12-31.
+114 jobs posted in the last 7 days in European countries, the EU, EMEA or worldwide. Updated 2027-01-01.
 
-- [Software engineering](#software-engineering) (20)
-- [Data and AI](#data-and-ai) (5)
+- [Software engineering](#software-engineering) (19)
+- [Data and AI](#data-and-ai) (3)
 - [DevOps, cloud and security](#devops-cloud-and-security) (2)
 - [Product and design](#product-and-design) (5)
-- [Sales, marketing and support](#sales-marketing-and-support) (28)
-- [Other roles](#other-roles) (54)
+- [Sales, marketing and support](#sales-marketing-and-support) (30)
+- [Other roles](#other-roles) (55)
 
 ## Software engineering
 
 | Job | Company | Where | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [Education Content Developer](https://jobs.ashbyhq.com/chainalysis-careers/c3ec3253-fe4e-4f28-b6c7-b5ec2b74dd69) | Chainalysis Careers | UK |  | Dec 31 |
 | [Backend Engineer, Trust and Safety](https://jobs.ashbyhq.com/resend/7d39bce5-f081-43e9-b89b-198b91e4f02a) | Resend | Ireland, USA |  | Dec 30 |
 | [Senior QA Automation Engineer - Consumer](https://jobs.ashbyhq.com/kraken.com/da9e1aff-3fda-4619-9e59-bbb11702de03) | Kraken.Com | Argentina, Brazil, Chile +13 |  | Dec 30 |
 | [Middle Java Engineer](https://jobs.ashbyhq.com/patrianna/4c5623d9-2816-4cf8-83c8-64b646fb4f25) | Patrianna | Poland, Ukraine |  | Dec 29 |
@@ -31,8 +32,6 @@
 | [Middle QA Engineer (with Payment/Fintech experience)](https://jobs.ashbyhq.com/GR8-TECH/7ab402f2-d7ce-4d2e-a5fa-be920dd5723a) | Gr8 Tech | Europe |  | Dec 28 |
 | [Chief Technology Officer](https://jobs.ashbyhq.com/easysoft/260bdfbc-ad1b-4cae-bfab-1d0ea5ef0714) | Easysoft | Ukraine |  | Dec 28 |
 | [Senior Software Engineer, Database Query Performance (SmithDB)](https://jobs.ashbyhq.com/langchain/f7ac2b20-e069-420c-89a3-3e17efe1483b) | Langchain | UK |  | Dec 27 |
-| [Senior Software Engineer](https://jobs.ashbyhq.com/paymentology/c0f468ab-5cb9-4c15-8147-697dec0cefaa) | Paymentology | Azerbaijan, Bosnia and Herzegovina, Cyprus +14 |  | Dec 24 |
-| [Senior Software Engineer](https://jobs.ashbyhq.com/overstory/a001fbdb-0ca9-4735-8e31-c1410f200c17) | Overstory | Canada, Switzerland, Denmark +7 |  | Dec 24 |
 
 ## Data and AI
 
@@ -41,8 +40,6 @@
 | [Senior Data Engineer (Growth Intelligence)](https://jobs.ashbyhq.com/pleo/90e057f2-4f78-4050-94c5-5a3adc18ba29) | Pleo | Denmark, Spain, UK +1 |  | Dec 30 |
 | [Senior Fullstack Data Analyst (Growth Intelligence)](https://jobs.ashbyhq.com/pleo/f487b354-51df-4e79-946f-ed598fd7d656) | Pleo | Denmark, Spain, UK +1 |  | Dec 30 |
 | [Senior Data Analyst](https://jobs.ashbyhq.com/ruby-labs/9c8fd615-955e-4fe5-b21e-b1afbbf84d6a) | Ruby Labs | Albania, Bosnia and Herzegovina, Bulgaria +21 |  | Dec 25 |
-| [Data Analyst](https://jobs.ashbyhq.com/sensor-tower/5f641fab-8d8c-4d65-8bfc-d77307e23421) | Sensor Tower | Poland, Portugal |  | Dec 24 |
-| [Project Manager - Data Science Integrations](https://jobs.ashbyhq.com/constructor/41dda106-9909-4049-9eb6-98e769247530) | Constructor | Germany |  | Dec 24 |
 
 ## DevOps, cloud and security
 
@@ -65,6 +62,13 @@
 
 | Job | Company | Where | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [Account Director, Channel Sales (France &amp; Germany)](https://technologyadvice.com/careers/opportunities/6296621004?gh_jid=6296621004) | TechnologyAdvice | UK | €70k-107k | Dec 31 |
+| [Senior Sales Engineer](https://jobs.ashbyhq.com/sift/54e93c3f-db24-4f9a-b1ed-16962f4d4105) | Sift | UK |  | Dec 31 |
+| [Digital Marketing Manager](https://jobs.ashbyhq.com/The-Flex/46f083fb-2e53-4c1b-bfbc-13be11ca031d) | The Flex | United Arab Emirates, Albania, Armenia +78 |  | Dec 31 |
+| [Growth Marketing Manager](https://jobs.ashbyhq.com/The-Flex/6b943b88-9263-49cf-8cc2-d65091ad9f85) | The Flex | United Arab Emirates, Albania, Armenia +78 |  | Dec 31 |
+| [Regional Sales Director](https://jobs.ashbyhq.com/illumio/6246ae51-a54c-4ca5-aead-812e10956346) | Illumio | Italy | €87k-109k | Dec 31 |
+| [Commercial Account Executive, Acquisition \| Remote \| Netherlands](https://job-boards.greenhouse.io/grafanalabs/jobs/6116456004) | Grafana Labs | Netherlands |  | Dec 31 |
+| [Performance Marketing Lead - Krak](https://jobs.ashbyhq.com/kraken.com/3ed63fa9-faf0-4d5b-955b-f89e53e25aa3) | Kraken.Com | USA, United Arab Emirates, Brazil +6 | \$96k-192k | Dec 31 |
 | [Mid-Market Account Director](https://www.five9.com/about/careers/job-detail?gh_jid=6309739004) | Five9 | UK |  | Dec 30 |
 | [Product Support Specialist (Talent Pool)](https://jobs.ashbyhq.com/secfix/612d98d6-17c6-4112-a125-9f20bd1f2230) | Secfix | Germany, Poland, Turkey |  | Dec 30 |
 | [Manager, Recruiting Operations](https://jobs.ashbyhq.com/kong/f308ad30-8b33-46f4-82a2-42f1b54131e6) | Kong | USA, UK | \$120k-180k | Dec 29 |
@@ -88,16 +92,22 @@
 | [Senior Customer Success Manager - French speaking (Remote)](https://jobs.ashbyhq.com/n8n/a443f3d2-a2e6-4cb6-a443-3e8bcf447776) | N8N | Albania, Austria, Bosnia and Herzegovina +23 |  | Dec 28 |
 | [Senior Customer Success Manager - DACH](https://jobs.ashbyhq.com/constructor/22718ba3-3370-4258-892c-373f57248c89) | Constructor | Germany, Spain, France +4 |  | Dec 27 |
 | [Customer Success Manager](https://www.cutover.com/careers?gh_jid=8243559003) | Cutover | UK |  | Dec 26 |
-| [Account Manager - EMEA](https://jobs.ashbyhq.com/wetravel/3f3dba49-d7c1-4639-9f73-75bab60fd78a) | Wetravel | Italy | \$42k | Dec 24 |
-| [Strategic Account Executive](https://job-boards.greenhouse.io/twilio/jobs/8511690) | Twilio | UK |  | Dec 24 |
-| [Enterprise Account Executive, Italy](https://job-boards.greenhouse.io/boomilp/jobs/6306536004) | Boomi | Italy |  | Dec 24 |
-| [New Business Account Executive - DACH](https://job-boards.greenhouse.io/gitlab/jobs/8998729002) | GitLab | Germany |  | Dec 24 |
-| [Strategic Pursuits Account Executive, DACH](https://job-boards.greenhouse.io/gitlab/jobs/8993714002) | GitLab | Germany |  | Dec 24 |
 
 ## Other roles
 
 | Job | Company | Where | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [GM - Sell Side](https://jobs.ashbyhq.com/tem/7e778836-c8b7-4e20-b937-9356909a56c3) | Tem | UK |  | Dec 31 |
+| [GM - Buy Side](https://jobs.ashbyhq.com/tem/ab2a7f41-aab9-4124-8a3e-04b5be872d58) | Tem | UK |  | Dec 31 |
+| [Global Service Manager - Legal Entity Management](https://job-boards.greenhouse.io/hspgroup/jobs/5522258008) | HSP Group | Poland, Spain, Hungary |  | Dec 31 |
+| [People Programs Specialist](https://job-boards.greenhouse.io/alpaca/jobs/6310279004) | Alpaca | EMEA |  | Dec 31 |
+| [Head of Growth](https://jobs.ashbyhq.com/The-Flex/8ae0e7b2-6b8a-46e0-8db1-af5bf596af24) | The Flex | United Arab Emirates, Albania, Armenia +78 |  | Dec 31 |
+| [General Manager, New Ventures](https://jobs.ashbyhq.com/The-Flex/e1609ac4-9d0a-468f-942a-52e58500840b) | The Flex | United Arab Emirates, Albania, Armenia +78 |  | Dec 31 |
+| [Entrepreneur in Residence (EIR)](https://jobs.ashbyhq.com/The-Flex/8cace842-de5c-4370-af79-a3e3adf9a791) | The Flex | United Arab Emirates, Albania, Armenia +78 |  | Dec 31 |
+| [Entrepreneur in Residence](https://jobs.ashbyhq.com/The-Flex/6c968f8d-e346-41e7-bf43-e7666f0ac5a7) | The Flex | United Arab Emirates, Albania, Armenia +78 |  | Dec 31 |
+| [Senior Program Manager](https://job-boards.greenhouse.io/hspgroup/jobs/5521848008) | HSP Group | Spain, Poland, Hungary +1 |  | Dec 31 |
+| [Subject Matter Expert – Professional, Scientific &amp; Technical Services - English/Spanish – Remote](https://jobs.ashbyhq.com/lilt-production/0341c506-cb5d-4191-98c1-15082dc8dba0) | Lilt Production | Spain |  | Dec 31 |
+| [Senior Channel Manager - Spain](https://jobs.ashbyhq.com/lightspeedhq/d45d55ba-9b7b-474c-acc0-7227125e8d18) | Lightspeedhq | Spain |  | Dec 31 |
 | [Revenue Strategy &amp; Operations Senior Manager, Planning &amp; Analytics](https://jobs.ashbyhq.com/dandy/653adbf4-8605-4e6d-9c5b-08f08620c531) | Dandy | Spain | €80k-100k | Dec 30 |
 | [AI Data Specialist - Romanian](https://jobs.lever.co/rws/933141d7-f52f-44e5-9657-9fb03c564e0a) | Rws | Canada, Germany, Spain +5 |  | Dec 30 |
 | [AI Data Specialist - Maltese](https://jobs.lever.co/rws/5e7db9e1-5ca8-42e0-bd4f-ccdc415f0489) | Rws | Belgium, Germany, UK +2 |  | Dec 30 |
@@ -107,7 +117,6 @@
 | [AI Script Editor\| 100% Remote](https://jobs.ashbyhq.com/foxelligroup/640b9add-4182-4709-8306-35098b1f9782) | Foxelligroup | Albania, Bosnia and Herzegovina, Bulgaria +22 |  | Dec 30 |
 | [Director of Risk Operations](https://jobs.ashbyhq.com/paddle/0b5a7b89-2dc2-4326-89a8-32cbbdd74ead) | Paddle | Canada, UK, Ireland +2 |  | Dec 30 |
 | [Payment Operations Manager](https://jobs.ashbyhq.com/growetalents/09359655-87f8-4368-9c0a-a119f486b9f2) | Growetalents | Europe |  | Dec 30 |
-| [Alpheratz - Finnish (Finland) Translation Quality Rater](https://jobs.lever.co/weloglobal/8de9cf5c-806c-483f-93c0-af61313a761a) | Weloglobal | Finland | \$28-35 / hour | Dec 30 |
 | [Fraud Analyst](https://jobs.ashbyhq.com/pleo/19b7ebc6-18ca-4340-9346-c9cd4746c03f) | Pleo | Denmark, Spain, UK +1 |  | Dec 30 |
 | [Senior Forward-Deployed Engineer - EMEA (France)](https://jobs.ashbyhq.com/clickhouse/34f9f534-67af-46ff-89a9-b3e0dece6a85) | Clickhouse | France |  | Dec 30 |
 | [Advertising Operations Associate](https://job-boards.greenhouse.io/rithumliboard/jobs/8521483) | Rithum LinkedIn Board | UK |  | Dec 29 |
@@ -143,14 +152,5 @@
 | [Junior Financial Controller](https://jobs.ashbyhq.com/Nivoda/dcc2275b-b727-4087-b800-36a307b9c3a6) | Nivoda | Spain, UK, Sweden |  | Dec 26 |
 | [Senior AI Creative Producer](https://jobs.ashbyhq.com/ruby-labs/856eef4a-f1ac-49d2-8e2c-9509f70b9c51) | Ruby Labs | Albania, Bosnia and Herzegovina, Bulgaria +21 |  | Dec 25 |
 | [User Acquisition Manager](https://jobs.ashbyhq.com/universe/5153c6ca-95f8-48a1-b55e-1fe5c6f3c694) | Universe | Poland, Ukraine |  | Dec 25 |
-| [Counsel, Data Licensing and Monetization](https://jobs.ashbyhq.com/rwazi/b80e73d7-1274-41bc-90ea-b2adf48ddad0) | Rwazi | Global |  | Dec 24 |
-| [Legal Counsel - Employment Law (H/F)](https://jobs.ashbyhq.com/pennylane/204653e7-0050-4bbf-8416-d62e31831dc4) | Pennylane | France |  | Dec 24 |
-| [User Acquisition Team Lead (Google Ads) \| Traffic7](https://job-boards.eu.greenhouse.io/boosta/jobs/5084858101) | Boosta | Ukraine |  | Dec 24 |
-| [Abuse E2E Management Specialist \| TechCore](https://job-boards.eu.greenhouse.io/boosta/jobs/5085862101) | Boosta | Ukraine |  | Dec 24 |
-| [Ad Accounts Team Lead \| Partner Company](https://job-boards.eu.greenhouse.io/boosta/jobs/5084211101) | Boosta | Ukraine |  | Dec 24 |
-| [Program Manager, Finance – Order-to-Cash Escalations](https://www.samsara.com/company/careers/roles/8433718?gh_jid=8433718) | Samsara | UK |  | Dec 24 |
-| [Program Manager, Shop Builder](https://jobs.lever.co/xsolla/efdc3f6a-3eed-4460-a260-038f28efcf47) | Xsolla | UK | \$40k-70k | Dec 24 |
-| [Ad Accounts Specialist (Freelance) \| Partner Company](https://job-boards.eu.greenhouse.io/boosta/jobs/5087166101) | Boosta | Ukraine |  | Dec 24 |
-| [Disputes Expert](https://job-boards.greenhouse.io/monzo/jobs/8405454) | Monzo | UK |  | Dec 24 |
 
 [Back to tech jobs](README.md) · Made with [ATS Jobs Feed](https://apify.com/hyraxdata/ats-jobs-feed)

@@ -1,31 +1,68 @@
 # Remote jobs in sales, marketing, support and other roles
 
-653 jobs posted in the last 7 days. Updated 2026-12-31.
+649 jobs posted in the last 7 days. Updated 2027-01-01.
 
 - [Sales, marketing and support](#sales-marketing-and-support) (210)
-- [Other roles](#other-roles) (443)
+- [Other roles](#other-roles) (439)
 
 ## Sales, marketing and support
 
 | Job | Company | Where | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [Manager, Inside Sales Representative](https://job-boards.greenhouse.io/soci/jobs/6306475004) | SOCi | USA |  | Jan 1 |
+| [Join our Talent Pool for Future Opportunities with Pushpay!](https://job-boards.greenhouse.io/pushpay/jobs/8523461) | Pushpay | USA |  | Dec 31 |
+| [Account Director, Channel Sales (France &amp; Germany)](https://technologyadvice.com/careers/opportunities/6296621004?gh_jid=6296621004) | TechnologyAdvice | UK | €70k-107k | Dec 31 |
+| [Director of Customer Success, Employer](https://job-boards.greenhouse.io/swordhealth/jobs/4562304009) | Sword | USA | \$183k-288k | Dec 31 |
+| [Solutions Architect (Post-Sales)](https://jobs.ashbyhq.com/remarcable-inc/18990f00-0ebe-4221-bba8-1958d1740115) | Remarcable Inc | USA | \$135k-165k | Dec 31 |
+| [Account Executive, SLED Accounts](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5090165101) | Veeam Software | USA | \$208k-347k | Dec 31 |
+| [Account Executive](https://jobs.ashbyhq.com/Clerk/dd942c5a-e3f6-44c7-b0a6-454c85cdbb99) | Clerk | USA |  | Dec 31 |
+| [Account Based Marketing (ABM) Specialist](https://jobs.ashbyhq.com/scribe/179705ef-5649-4f8f-828f-3d0d725a2886) | Scribe | USA | \$75k-110k | Dec 31 |
+| [Sales Activation Operations &amp; Insights Analyst](https://job-boards.greenhouse.io/humaninterest/jobs/8522610) | Human Interest | USA |  | Dec 31 |
+| [Senior Lifecycle Marketing Manager](https://jobs.ashbyhq.com/propel/77a51e2d-8a68-40e9-b8bb-fb3fa2996d5e) | Propel | USA |  | Dec 31 |
+| [Staff Marketing Manager (Customer Engagement)](https://jobs.ashbyhq.com/nerdwallet/6752fa92-a845-4315-ba43-7848bf35fb29) | Nerdwallet | USA | \$96k-180k | Dec 31 |
+| [Sr. Account Manager - AEC (Key Accounts)](https://www.esri.com/careers/5328763007?gh_jid=5328763007) | Esri | USA | \$114k-218k | Dec 31 |
+| [VP, Customer Success Operations](https://job-boards.greenhouse.io/knowbe4/jobs/9004496002) | KnowBe4 |  |  | Dec 31 |
+| [Join our Talent Pool for Future Opportunities with Resi!](https://job-boards.greenhouse.io/pushpay/jobs/8523439) | Pushpay | USA |  | Dec 31 |
+| [Senior Sales Engineer](https://jobs.ashbyhq.com/sift/54e93c3f-db24-4f9a-b1ed-16962f4d4105) | Sift | UK |  | Dec 31 |
+| [Enterprise Account Executive](https://jobs.ashbyhq.com/sift/96c23a70-83d6-4f72-ae67-7ef8437bec6f) | Sift | USA | \$230k-330k | Dec 31 |
+| [Technical Client Support Specialist](https://job-boards.greenhouse.io/cordance/jobs/5522277008) | Cordance | USA |  | Dec 31 |
+| [Sr. Sales Manager - Infrastructure](https://www.esri.com/careers/5330102007?gh_jid=5330102007) | Esri | USA | \$156k-270k | Dec 31 |
+| [Manager of Product Partnerships](https://jobs.ashbyhq.com/Jerry.ai/736de328-ee37-4651-b406-ac90a2d09105) | Jerry.Ai | USA | \$140k-180k | Dec 31 |
+| [Manager of Business Development/Strategic Partnerships](https://jobs.ashbyhq.com/Jerry.ai/a08a6c6f-5771-4c30-b1aa-f09cf486ce7c) | Jerry.Ai | USA | \$140k-180k | Dec 31 |
+| [Director of Product Partnerships](https://jobs.ashbyhq.com/Jerry.ai/01a88ccd-dd96-4015-9441-47b96125ee5e) | Jerry.Ai | USA | \$180k-220k | Dec 31 |
+| [Director of Business Development/Strategic Partnerships](https://jobs.ashbyhq.com/Jerry.ai/2013339d-dc5a-4d62-b742-f7770eee8521) | Jerry.Ai | USA | \$180k-220k | Dec 31 |
+| [Customer Support Manager](https://job-boards.greenhouse.io/renaissancelearning-nam/jobs/5506365008) | Renaissance Learning North America | USA |  | Dec 31 |
+| [Staff Technical Recruiter](https://jobs.ashbyhq.com/marqeta-inc/c6cf59f9-f138-4b2a-ba38-f0edf095da5d) | Marqeta Inc | USA |  | Dec 31 |
+| [Sales Operations Specialist](https://job-boards.greenhouse.io/hspgroup/jobs/5522172008) | HSP Group | India |  | Dec 31 |
+| [Account Executive - US](https://job-boards.greenhouse.io/alpaca/jobs/6294566004) | Alpaca | USA |  | Dec 31 |
+| [Senior Staff Customer Success Manager - Veterans Affairs](https://job-boards.greenhouse.io/rise8/jobs/5341731007) | Rise8 |  |  | Dec 31 |
+| [Senior Customer Success Manager - Federal Civilian Agency](https://job-boards.greenhouse.io/rise8/jobs/5341704007) | Rise8 |  |  | Dec 31 |
+| [Digital Marketing Manager](https://jobs.ashbyhq.com/The-Flex/46f083fb-2e53-4c1b-bfbc-13be11ca031d) | The Flex | United Arab Emirates, Albania, Armenia +78 |  | Dec 31 |
+| [Growth Marketing Manager](https://jobs.ashbyhq.com/The-Flex/6b943b88-9263-49cf-8cc2-d65091ad9f85) | The Flex | United Arab Emirates, Albania, Armenia +78 |  | Dec 31 |
+| [Account Director](https://job-boards.greenhouse.io/dscout/jobs/4570700009) | Dscout | USA |  | Dec 31 |
+| [Regional Sales Director](https://jobs.ashbyhq.com/illumio/6246ae51-a54c-4ca5-aead-812e10956346) | Illumio | Italy | €87k-109k | Dec 31 |
+| [Client Success Manager](https://jobs.ashbyhq.com/second-nature/60124083-226a-40a0-bd4b-b6eca30dfb2b) | Second Nature | USA | \$60k-65k | Dec 31 |
+| [Federal Account Executive - FedCiv](https://job-boards.greenhouse.io/trace3/jobs/8522984?gh_jid=8522984) | Trace3 |  | \$110k-130k | Dec 31 |
+| [Commercial Account Executive, Acquisition \| Remote \| Netherlands](https://job-boards.greenhouse.io/grafanalabs/jobs/6116456004) | Grafana Labs | Netherlands |  | Dec 31 |
+| [Performance Marketing Lead - Krak](https://jobs.ashbyhq.com/kraken.com/3ed63fa9-faf0-4d5b-955b-f89e53e25aa3) | Kraken.Com | USA, United Arab Emirates, Brazil +6 | \$96k-192k | Dec 31 |
+| [Business Development Intern](https://jobs.ashbyhq.com/0g/6822d339-d16a-4f2a-9ad6-4920eab4e024) | 0G | Singapore |  | Dec 31 |
+| [Marketing Intern](https://jobs.ashbyhq.com/0g/34ab0fb1-b85f-4b58-b9be-dfdcf2278d6c) | 0G | Singapore |  | Dec 31 |
 | [Senior Account Executive - Public Sector (FedCiv)](https://www.enterprisedb.com/careers/job-openings?gh_jid=8242517003) | EDB | USA |  | Dec 31 |
 | [Sr. Financial Analyst, US Sales](https://job-boards.greenhouse.io/nordicnaturals/jobs/4554786009) | Nordic Naturals | USA |  | Dec 31 |
 | [Strategic Sales Associate](https://jobs.ashbyhq.com/vynca/bdbae136-7ad8-49cd-ab48-46a2fa459a50) | Vynca | USA | \$70k-80k | Dec 31 |
 | [CMO - Chief Marketing Officer](https://jobs.ashbyhq.com/bidgely-inc/2af8ffdd-eb4a-4ea0-a280-3ccfd0d71f29) | Bidgely Inc | USA | \$225k-250k | Dec 30 |
-| [Director of Business Development](https://jobs.ashbyhq.com/xona-space/5e8459cf-b9b7-416e-af75-4c3ac9535472) | Xona Space | East Coast preferred |  | Dec 30 |
-| [Senior Manager, Client Experience Operations](https://jobs.ashbyhq.com/wealthsimple/09009028-1f83-4e0a-9976-d1f7a5864db8) | Wealthsimple | Canada, USA | 160k-180k CAD | Dec 30 |
+| [Director of Business Development, Timing](https://jobs.ashbyhq.com/xona-space/5e8459cf-b9b7-416e-af75-4c3ac9535472) | Xona Space | East Coast preferred |  | Dec 30 |
+| [Senior Manager, Client Experience Operations (Risk and Fraud Operations)](https://jobs.ashbyhq.com/wealthsimple/09009028-1f83-4e0a-9976-d1f7a5864db8) | Wealthsimple | Canada | 160k-180k CAD | Dec 30 |
 | [Director of Sales](https://jobs.ashbyhq.com/capchase/d1d3ca9b-81ba-4410-a6d4-6612979ff1ac) | Capchase | USA |  | Dec 30 |
 | [Account Executive, Commercial - Private Equity](https://job-boards.greenhouse.io/zscaler/jobs/5339174007) | Zscaler | USA | \$97k-139k | Dec 30 |
 | [Content Marketer (AEO &amp; SEO)](https://jobs.ashbyhq.com/PostHog/c4103ffb-e322-469a-9672-bb4587474bfd) | Posthog |  |  | Dec 30 |
 | [Sales Development Representative](https://job-boards.greenhouse.io/boulevard/jobs/4739306006) | Boulevard | USA |  | Dec 30 |
-| [Senior Talent Partner, Clinical](https://jobs.ashbyhq.com/abby-care/ae2766f8-a98a-4815-b015-8a683399bb71) | Abby Care | USA | \$110k-145k | Dec 30 |
+| [Senior Clinical Talent Partner](https://jobs.ashbyhq.com/abby-care/ae2766f8-a98a-4815-b015-8a683399bb71) | Abby Care | USA | \$110k-145k | Dec 30 |
 | [Enterprise Account Executive (remote, London)](https://job-boards.greenhouse.io/ketch/jobs/4572846009) | Ketch |  |  | Dec 30 |
 | [Enterprise Account Director, Department of Defense](https://job-boards.greenhouse.io/yubico/jobs/4562733009) | Yubico Inc. | USA | \$150k-165k | Dec 30 |
 | [Affiliate Marketing Specialists: Contract Role for Division Build-Out](https://jobs.ashbyhq.com/terac/f573c31c-9104-4806-b19d-b895aa463db7) | Terac | USA |  | Dec 30 |
 | [Enterprise Account Executive](https://jobs.ashbyhq.com/stuut-ai/e7f0c9b7-f145-4860-ad18-089b066e526d) | Stuut Ai | USA | \$310k-375k | Dec 30 |
 | [Enterprise Customer Success Manager](https://job-boards.greenhouse.io/blastpoint/jobs/5341038007) | BlastPoint | USA |  | Dec 30 |
-| [Account Executive, Enterprise](https://jobs.ashbyhq.com/sitecore/fdacbd08-3b76-4b91-a566-fe7761e91b8c) | Sitecore | USA |  | Dec 30 |
 | [Mid-Market Account Director](https://www.five9.com/about/careers/job-detail?gh_jid=6309739004) | Five9 | UK |  | Dec 30 |
 | [Account Executive II](https://job-boards.greenhouse.io/renaissancelearning-nam/jobs/5516419008) | Renaissance Learning North America | East |  | Dec 30 |
 | [Enterprise Account Executive, Federal](https://www.asana.com/jobs/apply/8489532?gh_jid=8489532) | Asana | USA |  | Dec 30 |
@@ -76,12 +113,10 @@
 | [Sales Account Executive - Enterprise](https://job-boards.greenhouse.io/zscaler/jobs/5339172007) | Zscaler | USA | \$138k-172k | Dec 29 |
 | [Sales Overlay, Offsite Discovery (Global)](https://jobs.ashbyhq.com/constructor/31def686-7341-4215-875c-bb4ecca1c131) | Constructor | Germany |  | Dec 29 |
 | [CPC- Processor Customer Support- 9197](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5510561008) | Datavant | USA | \$15-18 / hour | Dec 29 |
-| [CPC Processor Customer Support](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5507543008) | Datavant | USA | \$15-18 / hour | Dec 29 |
 | [Director, Talent Management &amp; Organizational Effectiveness](https://job-boards.greenhouse.io/karmanspacedefense/jobs/4566852009) | Karman Space &amp; Defense | USA | \$130k-190k | Dec 29 |
 | [Partner Sales Manager, LATAM](https://jobs.ashbyhq.com/snowflake/667197da-d636-4da2-9535-19d013391d16) | Snowflake | Chile |  | Dec 29 |
 | [Enterprise Business Development Manager](https://job-boards.greenhouse.io/roo/jobs/5521331008) | Roo |  | \$77k-100k | Dec 29 |
 | [Account Manager](https://planful.com/jobs/careers-list/?gh_jid=9002044002) | Planful | USA |  | Dec 29 |
-| [Field Marketing Manager](https://jobs.ashbyhq.com/talkiatry/0027b4cf-7ec7-42d4-8409-1f423915a112) | Talkiatry | USA | \$100k-125k | Dec 29 |
 | [Inside Sales Rep - Enrollment](https://job-boards.greenhouse.io/aura798/jobs/6281747004) | Aura | USA |  | Dec 29 |
 | [Regional Sales Director, DACH](https://job-boards.greenhouse.io/keyfactorinc/jobs/6307887004) | Keyfactor, Inc. | Germany |  | Dec 29 |
 | [Talent Partner](https://jobs.ashbyhq.com/lemon-io/baa56992-a8b1-4732-9c9a-496a696dbf97) | Lemon Io | USA |  | Dec 29 |
@@ -142,7 +177,6 @@
 | [Growth Marketing Manager, Programs](https://jobs.ashbyhq.com/linear/ea0f12b2-5f8c-475f-9e26-c66014d5a714) | Linear | USA |  | Dec 28 |
 | [Account Executive (Salt Lake City)](https://jobs.ashbyhq.com/glia/d77c6770-2f65-4b49-8593-3374ca4b9c19) | Glia | USA |  | Dec 28 |
 | [Enterprise Account Executive](https://jobs.ashbyhq.com/flowengineering/e302e3d7-2c31-4bc1-815f-639141b377f6) | Flowengineering | USA | \$280k-350k | Dec 28 |
-| [Manager, Provider Partnerships - Springfield, MA](https://jobs.ashbyhq.com/talkiatry/bf7ef489-cd45-48c3-83b4-f0e0c2914aa3) | Talkiatry | USA | \$80k-105k | Dec 28 |
 | [Director, Sales Operations](https://job-boards.greenhouse.io/boulevard/jobs/4738214006) | Boulevard | USA |  | Dec 28 |
 | [Account Manager](https://jobs.ashbyhq.com/compoundcontentstudio/d5ce7da0-be8a-404f-be02-1c5e05e29b7e) | Compoundcontentstudio | Canada, USA | \$80k-100k | Dec 28 |
 | [Senior Recruiter](https://job-boards.greenhouse.io/astropakllc/jobs/4570212009) | ASTRO PAK |  |  | Dec 28 |
@@ -185,45 +219,80 @@
 | [Senior Customer Success Manager - DACH](https://jobs.ashbyhq.com/constructor/22718ba3-3370-4258-892c-373f57248c89) | Constructor | Germany, Spain, France +4 |  | Dec 27 |
 | [School Partnerships Lead](https://job-boards.greenhouse.io/literacytree/jobs/4569069009) | Literacy Tree |  |  | Dec 26 |
 | [Customer Success Manager](https://www.cutover.com/careers?gh_jid=8243559003) | Cutover | UK |  | Dec 26 |
-| [Vice President, Sales](https://www.thorn.org/careers/application/?gh_jid=8991916002) | Thorn | USA |  | Dec 24 |
-| [Account Manager](https://www.thorn.org/careers/application/?gh_jid=8998035002) | Thorn | USA |  | Dec 24 |
-| [Business Development Representative (Clinical Industry)](https://jobs.ashbyhq.com/Scale%20Army%20Careers/511d6d6a-470a-46f2-ac23-caf5c1eff855) | Scale Army Careers | Argentina |  | Dec 24 |
-| [Strategic Account Executive](https://job-boards.greenhouse.io/versaterm/jobs/5520142008) | Versaterm | USA |  | Dec 24 |
-| [Strategic Account Manager](https://job-boards.greenhouse.io/versaterm/jobs/5520133008) | Versaterm | USA |  | Dec 24 |
-| [Mid-Market Account Executive](https://job-boards.greenhouse.io/versaterm/jobs/5520130008) | Versaterm | USA |  | Dec 24 |
-| [Enterprise Account Executive](https://job-boards.greenhouse.io/versaterm/jobs/5520138008) | Versaterm | USA |  | Dec 24 |
-| [Talent Attraction &amp; Experience Lead (Contract)](https://jobs.ashbyhq.com/cohere/7f4b2bb9-0de4-4c98-944e-2607fd72e51a) | Cohere | Canada | 215k-250k CAD | Dec 24 |
-| [Manager of Product Partnerships](https://jobs.ashbyhq.com/Jerry.ai/646f2148-ff6a-4366-8f94-a2fa84125ca1) | Jerry.Ai | USA | \$140k-180k | Dec 24 |
-| [Manager of Business Development/Strategic Partnerships](https://jobs.ashbyhq.com/Jerry.ai/32844427-ecb6-4ad2-945e-f15696844a0f) | Jerry.Ai | USA | \$140k-180k | Dec 24 |
-| [Director of Product Partnerships](https://jobs.ashbyhq.com/Jerry.ai/9928dc31-8287-4438-9af1-fa6e40149de3) | Jerry.Ai | USA | \$180k-220k | Dec 24 |
-| [Director of Business Development/Strategic Partnerships](https://jobs.ashbyhq.com/Jerry.ai/4ab62c72-953b-4574-a4cd-4180e84095e5) | Jerry.Ai | USA | \$180k-220k | Dec 24 |
-| [Marketing Operations &amp; Administrative Assistant](https://jobs.ashbyhq.com/Scale%20Army%20Careers/2add0a55-f128-4b33-b0cc-9dda1bf69465) | Scale Army Careers | Argentina, Egypt, Nigeria | \$1,500-1,900 / month | Dec 24 |
-| [Manager, Strategic Sourcing - Marketing, Creative &amp; Production](https://job-boards.greenhouse.io/doordashusa/jobs/8512872) | DoorDash USA | USA | \$131k-192k | Dec 24 |
-| [Enterprise Account Executive, Expansion (Remote)](https://job-boards.greenhouse.io/officespacesoftware/jobs/5517631008) | OfficeSpace Software | USA |  | Dec 24 |
-| [Enterprise Account Executive US Central (Remote US Central)](https://jobs.ashbyhq.com/n8n/5c5e6ff6-bca2-42fc-ba05-b69519d67bb9) | N8N | USA | \$220k-258k | Dec 24 |
-| [French Creative UI and Marketing Linguist (US-based)](https://jobs.lever.co/weloglobal/1f8e04a0-b468-4159-b35c-e007db37ad8e) | Weloglobal | USA |  | Dec 24 |
-| [Account Manager - EMEA](https://jobs.ashbyhq.com/wetravel/3f3dba49-d7c1-4639-9f73-75bab60fd78a) | Wetravel | Italy | \$42k | Dec 24 |
-| [Strategic Account Executive](https://job-boards.greenhouse.io/twilio/jobs/8511690) | Twilio | UK |  | Dec 24 |
-| [Enterprise Account Executive, Italy](https://job-boards.greenhouse.io/boomilp/jobs/6306536004) | Boomi | Italy |  | Dec 24 |
-| [Head of Strategic Partnerships](https://jobs.ashbyhq.com/Nash/c3bcb8ae-7506-4808-ab59-165630a4858d) | Nash | USA |  | Dec 24 |
-| [New Business Account Executive - DACH](https://job-boards.greenhouse.io/gitlab/jobs/8998729002) | GitLab | Germany |  | Dec 24 |
-| [Kazakh Language Manager - Localisation &amp; Growth Marketing](https://job-boards.greenhouse.io/okx/jobs/8242868003) | OKX | Kazakhstan |  | Dec 24 |
-| [Channel Partnerships Lead](https://jobs.ashbyhq.com/Nash/9ed78115-6191-48fc-b55e-019f7ad522a2) | Nash | USA |  | Dec 24 |
-| [English to Traditional Chinese (Taiwan) UI &amp; Marketing Linguist](https://jobs.lever.co/weloglobal/c9f57359-5cc5-4ebd-9ee9-a6749041a456) | Weloglobal | Taiwan |  | Dec 24 |
-| [Strategic Pursuits Account Executive, DACH](https://job-boards.greenhouse.io/gitlab/jobs/8993714002) | GitLab | Germany |  | Dec 24 |
-| [Account Executive - Dubai](https://jobs.ashbyhq.com/ema/ec68e7e5-ef08-4de6-83a5-d858bd63dec5) | Ema | United Arab Emirates |  | Dec 24 |
-| [Enterprise Account Executive](https://www.qualtrics.com/careers/us/en/job/8510521?gh_jid=8510521) | Qualtrics | India |  | Dec 24 |
-| [Public Sector Strategic Account Executive, Federal Civilian](https://job-boards.greenhouse.io/gitlab/jobs/8987043002) | GitLab | USA | \$122k-205k | Dec 24 |
-| [Public Sector Strategic Account Executive, FSI](https://job-boards.greenhouse.io/gitlab/jobs/8986983002) | GitLab | USA | \$122k-205k | Dec 24 |
-| [Account Executive, Commercial (Pacific Time Zone)](https://jobs.ashbyhq.com/airwallex/b48b5501-3ea9-40d5-90a6-0f4ff7ef3a20) | Airwallex | USA | \$146k-200k | Dec 24 |
-| [Customer Support Representative (Costa Rica)](https://jobs.ashbyhq.com/owner/155984a8-2879-4f8b-b919-09de4c01e29d) | Owner | Costa Rica |  | Dec 24 |
-| [Senior Executive Recruiter](https://job-boards.greenhouse.io/podium81/jobs/8512481) | Podium | USA |  | Dec 24 |
-| [Senior Sales Development Representative - Southeast](https://job-boards.greenhouse.io/dropzoneai/jobs/4563478009) | Dropzone AI | USA | \$85k-95k | Dec 24 |
 
 ## Other roles
 
 | Job | Company | Where | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [Senior Food Safety &amp; Supplier Qualification Manager](https://thrivemarketjobs.com/job_posting.html?id=4573839009&gh_jid=4573839009) | Thrive Market |  |  | Jan 1 |
+| [Market President, California](https://job-boards.greenhouse.io/habitathealth/jobs/5522442008) | Habitat Health | USA |  | Dec 31 |
+| [Amazon Operator (temporary/contract)](https://jobs.ashbyhq.com/BIOptimizers/5d9e7431-a646-4336-a5d9-49ad5ac4001a) | Bioptimizers | USA | \$80k-100k | Dec 31 |
+| [General Manager, Studio &amp; Story of America](https://job-boards.greenhouse.io/amiralearning/jobs/4573823009) | Amira Learning | USA | \$230k-265k | Dec 31 |
+| [Clinical Care Navigator - Outbound (Monday - Friday; 10:30am - 7:00pm ET)](https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/cbfd7752-b5f2-4240-b82b-bffc74cd76ee) | Deaa6Ad2 D184 436B B69E 17F761Da1D94 | USA | \$33-39 / hour | Dec 31 |
+| [HUD Contract Specialist](https://job-boards.greenhouse.io/assetliving/jobs/6308286004) | Asset Living |  | \$80k-90k | Dec 31 |
+| [Senior Design Engineer](https://jobs.ashbyhq.com/givebutter/f652c79d-82c8-4b0b-a87e-710fd243a4d6) | Givebutter | USA | \$160k-168k | Dec 31 |
+| [GM - Sell Side](https://jobs.ashbyhq.com/tem/7e778836-c8b7-4e20-b937-9356909a56c3) | Tem | UK |  | Dec 31 |
+| [GM - Buy Side](https://jobs.ashbyhq.com/tem/ab2a7f41-aab9-4124-8a3e-04b5be872d58) | Tem | UK |  | Dec 31 |
+| [Medical Assistant - Hawaii](https://job-boards.greenhouse.io/cadencehealth/jobs/4739529006) | Cadence Health |  |  | Dec 31 |
+| [Medical Assistant](https://job-boards.greenhouse.io/cadencehealth/jobs/4739507006) | Cadence Health |  |  | Dec 31 |
+| [Bilingual/Spanish Speaking Medical Assistant](https://job-boards.greenhouse.io/cadencehealth/jobs/4739527006) | Cadence Health |  |  | Dec 31 |
+| [Associate, AR](https://job-boards.greenhouse.io/chompscareers/jobs/5342063007) | Chomps |  |  | Dec 31 |
+| [NBC-HWC Health Coach](https://job-boards.greenhouse.io/cadencehealth/jobs/4739494006) | Cadence Health |  |  | Dec 31 |
+| [Bilingual/Spanish Speaking NBC-HWC Health Coach](https://job-boards.greenhouse.io/cadencehealth/jobs/4739492006) | Cadence Health |  |  | Dec 31 |
+| [SAP Integration Architect](https://jobs.ashbyhq.com/tessera-labs/32d2e296-7c5f-49db-b0e0-8bd01965ee18) | Tessera Labs | USA | \$150k-210k | Dec 31 |
+| [Part Time + Weekends Licensed Practical Nurse (CA license required)](https://job-boards.greenhouse.io/cadencehealth/jobs/4735064006) | Cadence Health |  |  | Dec 31 |
+| [Licensed Practical Nurse (CA license required)](https://job-boards.greenhouse.io/cadencehealth/jobs/4735063006) | Cadence Health |  |  | Dec 31 |
+| [Licensed Practical Nurse](https://job-boards.greenhouse.io/cadencehealth/jobs/4739500006) | Cadence Health |  |  | Dec 31 |
+| [Bilingual/Spanish Speaking Licensed Practical Nurse](https://job-boards.greenhouse.io/cadencehealth/jobs/4739499006) | Cadence Health |  |  | Dec 31 |
+| [Electrical Engineer (PE Required)](https://job-boards.greenhouse.io/meadeengineeringinc/jobs/4573655009) | Meade |  | \$117k-146k | Dec 31 |
+| [Senior Manager, Financial Crime Investigations &amp; Intelligence](https://jobs.ashbyhq.com/airwallex/2f7dd735-114e-48a8-9cad-4df35708d71b) | Airwallex | USA | \$128k-210k | Dec 31 |
+| [Accounts Receivable Manager](https://job-boards.greenhouse.io/oura/jobs/4566150009) | ŌURA | USA |  | Dec 31 |
+| [RCM Associate, Denials](https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/059b8383-c993-4376-9061-a45973a4df02) | Deaa6Ad2 D184 436B B69E 17F761Da1D94 | USA | \$24-28 / hour | Dec 31 |
+| [People Operations Generalist](https://jobs.ashbyhq.com/Jerry.ai/db92f025-b707-42ce-bbe3-9884bf49521f) | Jerry.Ai | Canada, USA | \$80k-100k | Dec 31 |
+| [People Operations &amp; Compliance Specialist](https://jobs.ashbyhq.com/Jerry.ai/bff3d97c-8d2f-4846-b2ca-d863849400f2) | Jerry.Ai | Canada, USA | \$80k-100k | Dec 31 |
+| [HR Generalist](https://jobs.ashbyhq.com/Jerry.ai/ade0505c-202e-492b-b25a-300413cf9784) | Jerry.Ai | Canada, USA | \$80k-100k | Dec 31 |
+| [Chief Financial Officer](https://job-boards.greenhouse.io/apartmentiq/jobs/8523435) | ApartmentIQ |  |  | Dec 31 |
+| [Operations Services Expert](https://jobs.ashbyhq.com/Forward%20Financing/9ec77f65-d765-47df-a31e-2fbeb5b0511f) | Forward Financing | Dominican Republic |  | Dec 31 |
+| [Senior Manager, Business Operations (Org Transformation)](https://jobs.ashbyhq.com/Jerry.ai/d0e617f3-dda2-4f90-b47c-66aa5d364515) | Jerry.Ai | USA | \$200k-230k | Dec 31 |
+| [Senior Manager, Business Operations (growth-stage startup)](https://jobs.ashbyhq.com/Jerry.ai/0c1f7ead-bab1-4df4-982f-7e43e9151507) | Jerry.Ai | USA | \$200k-230k | Dec 31 |
+| [AI Enablement Engineer](https://job-boards.greenhouse.io/amiralearning/jobs/4570847009) | Amira Learning | USA | \$200k-240k | Dec 31 |
+| [Legal Operations Associate, Compliance &amp; Automation (Remote)](https://jobs.ashbyhq.com/Jerry.ai/3e1d1ca7-9a74-4dde-bbe5-bb301bde186b) | Jerry.Ai | Canada, USA | \$65k-90k | Dec 31 |
+| [General Manager](https://jobs.ashbyhq.com/adaptive-innovations/1689f0f1-3264-4b6f-9f24-2c12fd7c96d8) | Adaptive Innovations | USA |  | Dec 31 |
+| [Legal Associate, Commercial (Insurtech, Remote)](https://jobs.ashbyhq.com/Jerry.ai/c969e39b-d730-43a6-a695-e4bc8f59bd77) | Jerry.Ai | Canada, USA | \$80k-110k | Dec 31 |
+| [Global Service Manager - Legal Entity Management](https://job-boards.greenhouse.io/hspgroup/jobs/5522258008) | HSP Group | Poland, Spain, Hungary |  | Dec 31 |
+| [Legal Analyst, Operations &amp; Automation (Remote)](https://jobs.ashbyhq.com/Jerry.ai/bfda5bd5-5ecd-46fc-bc6a-5e4a244b2952) | Jerry.Ai | Canada, USA | \$65k-90k | Dec 31 |
+| [Associate Counsel, Commercial &amp; Regulatory (Growth-stage tech startup)](https://jobs.ashbyhq.com/Jerry.ai/59718499-5552-4ed3-96b5-f9b12e9587e3) | Jerry.Ai | Canada, USA | \$105k-150k | Dec 31 |
+| [Loan Servicing Specialist - Remote](https://job-boards.greenhouse.io/knock/jobs/6310282004) | Knock |  |  | Dec 31 |
+| [Senior Growth Copywriter](https://jobs.ashbyhq.com/Jerry.ai/aca978d8-e4f1-4721-a65d-0299dc5c16ce) | Jerry.Ai | Canada, USA | \$120k-165k | Dec 31 |
+| [Senior Conversion Copywriter, Growth](https://jobs.ashbyhq.com/Jerry.ai/9c771c59-40e5-4a20-994a-e23e9643f5ca) | Jerry.Ai | Canada, USA | \$120k-165k | Dec 31 |
+| [Growth Copywriter](https://jobs.ashbyhq.com/Jerry.ai/02d6a427-46f5-447f-95f5-9259efd1ebdb) | Jerry.Ai | Canada, USA | \$100k-145k | Dec 31 |
+| [Conversion Copywriter, Growth](https://jobs.ashbyhq.com/Jerry.ai/14e47833-4194-440b-a737-2a2be1bbb633) | Jerry.Ai | Canada, USA | \$100k-145k | Dec 31 |
+| [Director of Global Production](https://job-boards.greenhouse.io/comfrt/jobs/4573489009) | Comfrt |  |  | Dec 31 |
+| [People Programs Specialist](https://job-boards.greenhouse.io/alpaca/jobs/6310279004) | Alpaca | EMEA |  | Dec 31 |
+| [Director of Business Intelligence](https://job-boards.greenhouse.io/onxmaps/jobs/4738261006) | onX | USA |  | Dec 31 |
+| [Business Intelligence Analyst](https://job-boards.greenhouse.io/onxmaps/jobs/4738174006) | onX | USA |  | Dec 31 |
+| [Head of Growth](https://jobs.ashbyhq.com/The-Flex/8ae0e7b2-6b8a-46e0-8db1-af5bf596af24) | The Flex | United Arab Emirates, Albania, Armenia +78 |  | Dec 31 |
+| [General Manager, New Ventures](https://jobs.ashbyhq.com/The-Flex/e1609ac4-9d0a-468f-942a-52e58500840b) | The Flex | United Arab Emirates, Albania, Armenia +78 |  | Dec 31 |
+| [Entrepreneur in Residence (EIR)](https://jobs.ashbyhq.com/The-Flex/8cace842-de5c-4370-af79-a3e3adf9a791) | The Flex | United Arab Emirates, Albania, Armenia +78 |  | Dec 31 |
+| [Entrepreneur in Residence](https://jobs.ashbyhq.com/The-Flex/6c968f8d-e346-41e7-bf43-e7666f0ac5a7) | The Flex | United Arab Emirates, Albania, Armenia +78 |  | Dec 31 |
+| [Virtual IOP Clinician – Florida](https://www.talkspace.com/careers/job?gh_jid=6310268004) | Talkspace |  |  | Dec 31 |
+| [Director of Franchise Development](https://job-boards.greenhouse.io/empowerbrands/jobs/5522157008) | Empower Brands | USA |  | Dec 31 |
+| [Senior Program Manager](https://job-boards.greenhouse.io/hspgroup/jobs/5521848008) | HSP Group | Spain, Poland, Hungary +1 |  | Dec 31 |
+| [Field Engineering Supervisor](https://jobs.lever.co/networkconnex/2684e7ed-918a-4c1c-9892-16142e40b65c) | Networkconnex | USA | \$120k-150k | Dec 31 |
+| [Field Scheduling Manager](https://jobs.lever.co/networkconnex/fff1f3bf-9f13-46d9-8489-07db3254b66f) | Networkconnex | USA | \$135k-175k | Dec 31 |
+| [Business Automation Engineer](https://job-boards.greenhouse.io/donorbox/jobs/4765563005) | Donorbox | Latin America |  | Dec 31 |
+| [Home Services Operations Manager](https://job-boards.greenhouse.io/welbehealth/jobs/9001155002) | WelbeHealth | USA | \$99k-131k | Dec 31 |
+| [Subject Matter Expert – Professional, Scientific &amp; Technical Services - English/Spanish – Remote](https://jobs.ashbyhq.com/lilt-production/0341c506-cb5d-4191-98c1-15082dc8dba0) | Lilt Production | Spain |  | Dec 31 |
+| [Controller, Techncial Accounting](https://jobs.ashbyhq.com/duck-duck-go/290c31dd-5397-45dc-a67d-6fc96f0f2ed7) | Duck Duck Go | USA | \$215k | Dec 31 |
+| [Engagement Manager, Professional Services' US (East)](https://boards.greenhouse.io/neo4j/jobs/4739249006?gh_jid=4739249006) | Neo4j | USA | \$120k-165k | Dec 31 |
+| [Senior Project Manager - Life Sciences](https://jobs.lever.co/weloglobal/2f2d1d2d-2677-4cce-b66d-37692af4e90d) | Weloglobal | Argentina, Mexico |  | Dec 31 |
+| [Senior Channel Manager - Spain](https://jobs.ashbyhq.com/lightspeedhq/d45d55ba-9b7b-474c-acc0-7227125e8d18) | Lightspeedhq | Spain |  | Dec 31 |
+| [Affiliate Growth](https://jobs.ashbyhq.com/superpower/e4cb4ff3-84f5-4451-a3a6-5b825486fd8d) | Superpower | USA |  | Dec 31 |
+| [Head of Performance](https://jobs.ashbyhq.com/superpower/007bba84-fb30-44a6-bbf4-a57bcc35269f) | Superpower | USA |  | Dec 31 |
+| [Cyber Claims Specialist](https://cowbell.insure/careers/open-positions/?gh_jid=8239878003) | Cowbell Cyber Inc. | USA |  | Dec 31 |
+| [Manager, Payer Success &amp; Implementations](https://jobs.ashbyhq.com/nest-health/c809b36b-b125-45f5-b0eb-0d907f4fffb1) | Nest Health | USA |  | Dec 31 |
+| [AI Education &amp; Certification Intern](https://jobs.ashbyhq.com/0g/62bdd70b-7d42-4e81-ac97-06cc32ed4008) | 0G | Singapore |  | Dec 31 |
+| [Manager - FDE (Forward Deployed Engineering)](https://databricks.com/company/careers/open-positions/job?gh_jid=9004186002) | Databricks | India |  | Dec 31 |
 | [EDI Specialist](https://job-boards.greenhouse.io/dentalxchange/jobs/5519954008) | DentalXChange | USA |  | Dec 31 |
 | [Senior Project Manager](https://jobs.ashbyhq.com/vynca/5ef05e46-c731-46e6-9681-b6e35e0c8260) | Vynca | USA | \$120k-140k | Dec 31 |
 | [Director of Account Management](https://jobs.ashbyhq.com/vynca/9d47aaa4-b2cb-4602-b985-66849fa3116b) | Vynca | USA | \$140k-150k | Dec 31 |
@@ -274,7 +343,6 @@
 | [Staff, Internal Audit](https://sofi.com/careers/job/8244206003?gh_jid=8244206003) | SoFi | USA |  | Dec 30 |
 | [Head of Growth](https://jobs.ashbyhq.com/stuut-ai/f921c17f-200c-44b2-ba61-c1b7c88f6fb6) | Stuut Ai | USA | \$250k-310k | Dec 30 |
 | [Head of Treasury &amp; Strategic Finance](https://job-boards.greenhouse.io/helloheart/jobs/9003774002) | Hello Heart | USA |  | Dec 30 |
-| [Director, People Systems and Processes](https://jobs.ashbyhq.com/talkiatry/7a0e79a2-a09a-45f7-9297-8f7e7263f457) | Talkiatry | USA | \$175k-200k | Dec 30 |
 | [AI Data Specialist - Romanian](https://jobs.lever.co/rws/933141d7-f52f-44e5-9657-9fb03c564e0a) | Rws | Canada, Germany, Spain +5 |  | Dec 30 |
 | [Project Manager](https://job-boards.greenhouse.io/reactivate/jobs/4739284006) | Reactivate |  |  | Dec 30 |
 | [Sr Phlebotomist - Moline, IL](https://job-boards.greenhouse.io/natera/jobs/6303712004) | Natera | USA |  | Dec 30 |
@@ -335,7 +403,6 @@
 | [Iowa \| FNP or PMHNP – Telehealth Addiction &amp; Mental Health Care](https://job-boards.greenhouse.io/joinaffect/jobs/5520924008) | Affect |  |  | Dec 30 |
 | [Director of Risk Operations](https://jobs.ashbyhq.com/paddle/0b5a7b89-2dc2-4326-89a8-32cbbdd74ead) | Paddle | Canada, UK, Ireland +2 |  | Dec 30 |
 | [Payment Operations Manager](https://jobs.ashbyhq.com/growetalents/09359655-87f8-4368-9c0a-a119f486b9f2) | Growetalents | Europe |  | Dec 30 |
-| [Alpheratz - Finnish (Finland) Translation Quality Rater](https://jobs.lever.co/weloglobal/8de9cf5c-806c-483f-93c0-af61313a761a) | Weloglobal | Finland | \$28-35 / hour | Dec 30 |
 | [Fraud Analyst](https://jobs.ashbyhq.com/pleo/19b7ebc6-18ca-4340-9346-c9cd4746c03f) | Pleo | Denmark, Spain, UK +1 |  | Dec 30 |
 | [Communications Lead, MENA](https://jobs.ashbyhq.com/mistral.ai/7ec4bee4-85b5-4c11-b9d2-71902f09fb00) | Mistral.Ai | United Arab Emirates |  | Dec 30 |
 | [Senior Game Mathematician](https://jobs.ashbyhq.com/playson/2936df07-37c9-4722-9afd-37ddccf26542) | Playson | European Union |  | Dec 30 |
@@ -344,6 +411,7 @@
 | [Quereinsteiger im Vertrieb Homeoffice (w/m/d)](https://job-boards.greenhouse.io/smavagmbh/jobs/8244746003) | smava GmbH |  |  | Dec 30 |
 | [Bankkaufmann/-frau - als Kreditspezialist im Homeoffice (m/w/d)](https://job-boards.greenhouse.io/smavagmbh/jobs/8244747003) | smava GmbH |  |  | Dec 30 |
 | [Senior Forward-Deployed Engineer - EMEA (France)](https://jobs.ashbyhq.com/clickhouse/34f9f534-67af-46ff-89a9-b3e0dece6a85) | Clickhouse | France |  | Dec 30 |
+| [Social Media Manager](https://jobs.ashbyhq.com/superpower/90b1b316-e3e2-4334-b758-7cf483521c30) | Superpower | USA |  | Dec 30 |
 | [Special Officer](https://jobs.ashbyhq.com/bjakcareer/3769851a-6042-42a2-996d-781955c7a700) | Bjakcareer | Hong Kong |  | Dec 30 |
 | [Personal Assistant](https://jobs.ashbyhq.com/bjakcareer/45727fc0-ea70-400c-aa4b-6af7537dc009) | Bjakcareer | Hong Kong |  | Dec 30 |
 | [EHS &amp; Social Compliance Manager](https://job-boards.greenhouse.io/fictiv/jobs/8991951002) | Fictiv | China |  | Dec 30 |
@@ -364,7 +432,6 @@
 | [Senior Tax Manager](https://vitalfarms.com/current-job-openings/?gh_jid=4767487005) | Vital Farms |  |  | Dec 29 |
 | [Process Server Performance Specialist](https://www.abclegal.com/job-openings/job?id=8245051003&gh_jid=8245051003) | ABC Legal Services | USA |  | Dec 29 |
 | [Technical Support Representative — APAC](https://jobs.ashbyhq.com/tapcart/a1f345a5-8b0b-4a3a-b8f8-916108e19444) | Tapcart | Australia |  | Dec 29 |
-| [Key Account Leader, Majors West](https://jobs.ashbyhq.com/skydio/e5ec9d91-1ce8-42dc-8fea-6fdf68ebaeac) | Skydio | USA |  | Dec 29 |
 | [Director of PMO](https://job-boards.greenhouse.io/nordicnaturals/jobs/4556678009) | Nordic Naturals | USA |  | Dec 29 |
 | [Sr Phlebotomist PRN - Rockville MD](https://job-boards.greenhouse.io/natera/jobs/6308635004) | Natera | USA |  | Dec 29 |
 | [AI Tutor, Immigration Law - Temporary](https://job-boards.greenhouse.io/spacexglobal/jobs/8999068002) | SpaceX\_Global | USA |  | Dec 29 |
@@ -400,7 +467,6 @@
 | [Quality Assurance Automation Engineer Lead](https://job-boards.greenhouse.io/pointc/jobs/5519114008) | Point C | USA | \$100k-110k | Dec 29 |
 | [Strategic Channel Manager \| France \| Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6308200004) | Grafana Labs | France |  | Dec 29 |
 | [Director of ERP Strategy and Operations](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4571717009) | Industrial Electric Mfg. | USA |  | Dec 29 |
-| [Centralized Collections Associate](https://job-boards.greenhouse.io/assetliving/jobs/6308208004) | Asset Living |  |  | Dec 29 |
 | [Design Director](https://job-boards.greenhouse.io/comfrt/jobs/4571713009) | Comfrt |  |  | Dec 29 |
 | [Practice Coordinator](https://job-boards.greenhouse.io/oncoverycare/jobs/5339592007) | OncoveryCare |  |  | Dec 29 |
 | [Senior Manager, Insights &amp; Planning](https://job-boards.greenhouse.io/humaninterest/jobs/8521339) | Human Interest | USA |  | Dec 29 |
@@ -431,7 +497,6 @@
 | [Director, GRC](https://jobs.lever.co/lyrahealth/2c739e9b-39de-4581-8318-5abdc1b028e6) | Lyrahealth | USA | \$180k-248k | Dec 29 |
 | [District Manager, CONOSUR](https://jobs.ashbyhq.com/snowflake/974ceb10-89da-480e-89f2-5d6a2e76ee00) | Snowflake | Chile |  | Dec 29 |
 | [Telehealth Physical Therapist - Ortho/Pelvic](https://yourfuture.urpt.com/job/5339553007/?gh_jid=5339553007) | Upstream Rehabilitation | USA |  | Dec 29 |
-| [Copywriter](https://jobs.ashbyhq.com/talkiatry/45629bd4-a170-4bf9-be3d-1fe8e76fc0e3) | Talkiatry | USA | \$85k-105k | Dec 29 |
 | [Principal Researcher, AI in Education](https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5519399008) | American Institutes for Research | USA | \$150k-175k | Dec 29 |
 | [Full Time Licensed Therapist - Substance Use Disorders](https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/3d225d35-0d3b-4ef0-882b-86ce26f4b709) | Deaa6Ad2 D184 436B B69E 17F761Da1D94 | USA | \$80k-95k | Dec 29 |
 | [Google Analytics Subject Matter Expert](https://boards.greenhouse.io/accenturefederalservices/jobs/4737345006?gh_jid=4737345006) | Accenture Federal Services | USA | \$89k-170k | Dec 29 |
@@ -530,7 +595,6 @@
 | [Principal Technical Director, Veterans Affairs](https://job-boards.greenhouse.io/rise8/jobs/5338784007) | Rise8 |  |  | Dec 28 |
 | [Contract Accounting Manager](https://job-boards.greenhouse.io/customerio/jobs/8517826) | Customer.io | Americas |  | Dec 28 |
 | [Principal Program Director, Veterans Affairs](https://job-boards.greenhouse.io/rise8/jobs/5338781007) | Rise8 |  |  | Dec 28 |
-| [Senior Copywriter](https://jobs.ashbyhq.com/talkiatry/74a77a85-e037-4df9-825a-e8791155a27e) | Talkiatry | USA | \$110k-120k | Dec 28 |
 | [Clinical Outreach Specialist](https://jobs.ashbyhq.com/vynca/391b4cce-d148-4773-8b51-1545290d608a) | Vynca | USA | \$27-30 / hour | Dec 28 |
 | [Implementation Coordinator](https://job-boards.greenhouse.io/oasishealthpartners/jobs/5513684008) | Oasis Health Partners |  | \$75k-90k | Dec 28 |
 | [Partner Concierge- Central](https://jobs.ashbyhq.com/netboxlabs/0d953791-d878-41e8-974c-371f5c7098cb) | Netboxlabs | USA | \$65k-75k | Dec 28 |
@@ -558,7 +622,6 @@
 | [Business Solutions Consultant, Pharmacy Benefit Management](https://job-boards.greenhouse.io/edgewoodpartnersinsurancecenter/jobs/8987663002) | EPIC Brokers | USA |  | Dec 28 |
 | [Head of Pricing (East Coast Based)](https://jobs.ashbyhq.com/n8n/80fc41ab-9e52-48a7-8cc2-75dd56ee62bc) | N8N | USA |  | Dec 28 |
 | [Deputy General Counsel](https://jobs.ashbyhq.com/pearlhealth/736e62fe-cb48-42a9-8939-52d4293446d7) | Pearlhealth | USA |  | Dec 28 |
-| [Go-To-Market Director](https://boards.greenhouse.io/guidepointsecurity/jobs/6306869004?gh_jid=6306869004) | GuidePoint Security |  |  | Dec 28 |
 | [Director, Enterprise Accounts - North America](https://job-boards.eu.greenhouse.io/mariadbplc/jobs/5079739101) | MariaDB plc | USA |  | Dec 28 |
 | [Security &amp; Compliance Specialist (GRC + IT)](https://jobs.lever.co/doola/eab0c25a-cb55-427e-8265-26abce260f9d) | Doola | Serbia |  | Dec 28 |
 | [Staff Data &amp; AI Governance Manager](https://jobs.ashbyhq.com/gravie/19e98b85-be28-490a-a506-0b9ba707b75b) | Gravie | USA | \$141k-188k | Dec 28 |
@@ -566,7 +629,6 @@
 | [Customer Life Cycle Representative](https://job-boards.greenhouse.io/sonicwall/jobs/8371066) | SonicWall | USA |  | Dec 28 |
 | [Senior Accountant](https://jobs.ashbyhq.com/dash0/63fb3c56-da82-496d-a64c-ccce2e4f059a) | Dash0 | USA |  | Dec 28 |
 | [Legal Operations Analyst](https://www.axiomlaw.com/careers/lawyers/available-positions/9000718002?gh_jid=9000718002) | Axiom Talent Platform | USA |  | Dec 28 |
-| [Claims Examiner](https://job-boards.greenhouse.io/pointc/jobs/5498067008) | Point C | USA | \$19-22 / hour | Dec 28 |
 | [Value Relationship Partner](https://job-boards.greenhouse.io/xsolisinc/jobs/4560449009) | Xsolis, Inc |  |  | Dec 28 |
 | [Technical Underwriting Manager](https://jobs.ashbyhq.com/mgtinsurance/db7c8920-56f4-4af6-8cd3-479d681699cf) | Mgtinsurance | USA |  | Dec 28 |
 | [Programmatic Specialist](https://jobs.ashbyhq.com/829studios/8972283e-bea8-40b1-9912-3893847dc3ca) | 829Studios | USA | \$75k-85k | Dec 28 |
@@ -601,71 +663,5 @@
 | [Senior AI Creative Producer](https://jobs.ashbyhq.com/ruby-labs/856eef4a-f1ac-49d2-8e2c-9509f70b9c51) | Ruby Labs | Albania, Bosnia and Herzegovina, Bulgaria +21 |  | Dec 25 |
 | [User Acquisition Manager](https://jobs.ashbyhq.com/universe/5153c6ca-95f8-48a1-b55e-1fe5c6f3c694) | Universe | Poland, Ukraine |  | Dec 25 |
 | [Senior Counsel](https://job-boards.greenhouse.io/tysonmendesllp/jobs/5520202008) | Tyson &amp; Mendes LLP | USA | \$160k-190k | Dec 25 |
-| [Senior Serdes Characterization &amp; Post-Silicon Validation Engineer](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520184008) | K2 Space | USA |  | Dec 24 |
-| [Senior RF/mmWave Post-Silicon Validation Engineer](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520183008) | K2 Space | USA |  | Dec 24 |
-| [Senior Post-Silicon Validation Engineer](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520182008) | K2 Space | USA |  | Dec 24 |
-| [Senior ASIC Package Design Engineer](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520181008) | K2 Space | USA |  | Dec 24 |
-| [Principal ASIC Synthesis and Timing Engineer](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520180008) | K2 Space | USA |  | Dec 24 |
-| [Senior FPGA Prototyping Engineer](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520179008) | K2 Space | USA |  | Dec 24 |
-| [Principal ASIC Physical Design Engineer](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520178008) | K2 Space | USA |  | Dec 24 |
-| [Principal ASIC Package Design Engineer](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5520176008) | K2 Space | USA |  | Dec 24 |
-| [Program Manager - Care Coordination](https://jobs.ashbyhq.com/rainfallhealth/2f2084e1-70f2-4f51-8b81-6dc268f29dbb) | Rainfallhealth | USA |  | Dec 24 |
-| [Head of Defense Industrial Base Delivery](https://www.exiger.com/careers/?gh_jid=6306694004) | Exiger | USA |  | Dec 24 |
-| [Director, Revenue Operations](https://www.thorn.org/careers/application/?gh_jid=8991923002) | Thorn | USA |  | Dec 24 |
-| [Peer Success Manager](https://www.kaseya.com/careers/jobs/id/6226162004/?gh_jid=6226162004) | Kaseya Careers | USA |  | Dec 24 |
-| [Lead, Social Media](https://jobs.ashbyhq.com/wealthsimple/832ea3b8-9efd-4407-b38c-18f9ba85907b) | Wealthsimple | Canada | 118k-148k CAD | Dec 24 |
-| [Project Accounting Analyst](https://job-boards.greenhouse.io/apexcompanies/jobs/5520034008) | Apex Companies |  | \$26-33 / hour | Dec 24 |
-| [Creative Producer, Social Media](https://jobs.ashbyhq.com/wealthsimple/8327546e-d4f5-41c1-937e-203ce21b30b5) | Wealthsimple | Canada | 118k-148k CAD | Dec 24 |
-| [Underwriter, Mortgages](https://jobs.ashbyhq.com/neofinancial/eeb0722c-981e-4b2a-a602-1bf2d0488ffd) | Neofinancial | Canada |  | Dec 24 |
-| [Counsel, Data Licensing and Monetization](https://jobs.ashbyhq.com/rwazi/b80e73d7-1274-41bc-90ea-b2adf48ddad0) | Rwazi | Global |  | Dec 24 |
-| [People Operations Generalist](https://jobs.ashbyhq.com/Jerry.ai/954a4fb4-49d9-4c1d-aafd-5aed255e879b) | Jerry.Ai | Canada, USA | \$80k-100k | Dec 24 |
-| [People Operations &amp; Compliance Specialist](https://jobs.ashbyhq.com/Jerry.ai/1910aac9-aa5e-473e-9024-08bf99a6bfe4) | Jerry.Ai | Canada, USA | \$80k-100k | Dec 24 |
-| [HR Generalist](https://jobs.ashbyhq.com/Jerry.ai/52e80e97-9831-4a8f-bf49-eb59c5fc52c6) | Jerry.Ai | Canada, USA | \$80k-100k | Dec 24 |
-| [Senior Manager, Business Operations (Org Transformation)](https://jobs.ashbyhq.com/Jerry.ai/35883183-8240-43a3-9442-85497b4686f6) | Jerry.Ai | USA | \$200k-230k | Dec 24 |
-| [Senior Manager, Business Operations (growth-stage startup)](https://jobs.ashbyhq.com/Jerry.ai/6baca842-f074-4d98-a1b7-ae8e4bb50a4e) | Jerry.Ai | USA | \$200k-230k | Dec 24 |
-| [Legal Operations Associate, Compliance &amp; Automation (Remote)](https://jobs.ashbyhq.com/Jerry.ai/969979b4-bff8-4828-b8b1-822426f7ca93) | Jerry.Ai | Canada, USA | \$65k-90k | Dec 24 |
-| [Legal Associate, Commercial (Insurtech, Remote)](https://jobs.ashbyhq.com/Jerry.ai/5019e4e2-44ea-422c-9847-e0e2bde7ee48) | Jerry.Ai | Canada, USA | \$80k-110k | Dec 24 |
-| [Associate General Counsel, Life Sciences Division](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5518869008) | Datavant | USA | \$263k-318k | Dec 24 |
-| [Legal Analyst, Operations &amp; Automation (Remote)](https://jobs.ashbyhq.com/Jerry.ai/bf4f0f46-dea7-4f2f-ad5a-040ee0b683b4) | Jerry.Ai | Canada, USA | \$65k-90k | Dec 24 |
-| [Associate Counsel, Commercial &amp; Regulatory (Growth-stage tech startup)](https://jobs.ashbyhq.com/Jerry.ai/546536c7-c182-4e6f-9c06-a1215333210a) | Jerry.Ai | Canada, USA | \$105k-150k | Dec 24 |
-| [Senior Growth Copywriter](https://jobs.ashbyhq.com/Jerry.ai/208ac7a8-1e99-401d-ad44-143b97138225) | Jerry.Ai | Canada, USA | \$120k-165k | Dec 24 |
-| [Senior Conversion Copywriter, Growth](https://jobs.ashbyhq.com/Jerry.ai/dce5fdfc-9acf-4fbd-b689-e2bfea9e6c38) | Jerry.Ai | Canada, USA | \$120k-165k | Dec 24 |
-| [Simulation Specialist, AMER (R6171)](https://jobs.ashbyhq.com/shield/f302dc59-e52f-4edb-aef3-6046c128b472) | Shield | USA | \$280k-420k | Dec 24 |
-| [Scrum Master](https://boards.greenhouse.io/capitaltg/jobs/5336748007?gh_jid=5336748007) | Capital Technology Group | USA |  | Dec 24 |
-| [Growth Copywriter](https://jobs.ashbyhq.com/Jerry.ai/cedec66c-d47f-4cef-8fd5-40ec8d5b4ed4) | Jerry.Ai | Canada, USA | \$100k-145k | Dec 24 |
-| [Conversion Copywriter, Growth](https://jobs.ashbyhq.com/Jerry.ai/5b61d775-0bea-4f5c-b92d-ebb56235ed0e) | Jerry.Ai | Canada, USA | \$100k-145k | Dec 24 |
-| [Couples Therapist](https://jobs.ashbyhq.com/OurRitual/2712ea85-b8e8-4da9-8661-c4acc3d98fb2) | Ourritual | Canada |  | Dec 24 |
-| [Social Media Manager](https://jobs.lever.co/doola/bb4647a5-f2f6-47cc-b8d1-3a043e701800) | Doola | Argentina, Chile, Colombia +4 |  | Dec 24 |
-| [Event Manager, Webinars and Conferences](https://job-boards.greenhouse.io/officespacesoftware/jobs/5519781008) | OfficeSpace Software | USA |  | Dec 24 |
-| [ABX Manager, Mid-Market and Experiences](https://job-boards.greenhouse.io/officespacesoftware/jobs/5519755008) | OfficeSpace Software | USA |  | Dec 24 |
-| [Performance Management Lead (HR)](https://job-boards.greenhouse.io/knowledgecity/jobs/4568609009) | KnowledgeCity | Pakistan |  | Dec 24 |
-| [Partner &amp; Alliances Manager](https://job-boards.greenhouse.io/starburst/jobs/5515597008) | Starburst | USA |  | Dec 24 |
-| [Senior Collections Specialist](https://job-boards.greenhouse.io/dscout/jobs/4567580009) | Dscout | USA |  | Dec 24 |
-| [Territory Manager (Southwest Oregon)](https://jobs.ashbyhq.com/halter/57c3dc1b-14b5-49c5-99d5-284bf1937b2c) | Halter | USA | \$140k-160k | Dec 24 |
-| [Legal Counsel - Employment Law (H/F)](https://jobs.ashbyhq.com/pennylane/204653e7-0050-4bbf-8416-d62e31831dc4) | Pennylane | France |  | Dec 24 |
-| [IT Operations Technical Lead](https://job-boards.greenhouse.io/axle/jobs/5336665007) | Axle |  | \$150k-170k | Dec 24 |
-| [Senior Revenue Analytics Analyst](https://job-boards.greenhouse.io/gitlab/jobs/8999384002) | GitLab | USA | \$132k-198k | Dec 24 |
-| [Franchise Business Consultant](https://job-boards.greenhouse.io/empowerbrands/jobs/5520036008) | Empower Brands | USA |  | Dec 24 |
-| [Principal Economist, Healthcare Systems, Value, &amp; Policy](https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5519427008) | American Institutes for Research | USA | \$150k-185k | Dec 24 |
-| [User Acquisition Team Lead (Google Ads) \| Traffic7](https://job-boards.eu.greenhouse.io/boosta/jobs/5084858101) | Boosta | Ukraine |  | Dec 24 |
-| [Manager, National Field Account Management](https://careers.cargurus.com/us/en/job/8494511?gh_jid=8494511) | CarGurus | USA | \$148k-185k | Dec 24 |
-| [Abuse E2E Management Specialist \| TechCore](https://job-boards.eu.greenhouse.io/boosta/jobs/5085862101) | Boosta | Ukraine |  | Dec 24 |
-| [Ad Accounts Team Lead \| Partner Company](https://job-boards.eu.greenhouse.io/boosta/jobs/5084211101) | Boosta | Ukraine |  | Dec 24 |
-| [HR Consultant for Theft Cases (Contract)](https://jobs.ashbyhq.com/Panoptyc/97b5a0df-8d53-4102-ad88-ff2833a433c7) | Panoptyc | USA |  | Dec 24 |
-| [Legal Counsel - US](https://jobs.ashbyhq.com/Cint/89c027a9-f349-42de-8c0f-19dccc661c42) | Cint | USA |  | Dec 24 |
-| [Program Manager, Finance – Order-to-Cash Escalations](https://www.samsara.com/company/careers/roles/8433718?gh_jid=8433718) | Samsara | UK |  | Dec 24 |
-| [Program Manager, Shop Builder](https://jobs.lever.co/xsolla/efdc3f6a-3eed-4460-a260-038f28efcf47) | Xsolla | UK | \$40k-70k | Dec 24 |
-| [Ad Accounts Specialist (Freelance) \| Partner Company](https://job-boards.eu.greenhouse.io/boosta/jobs/5087166101) | Boosta | Ukraine |  | Dec 24 |
-| [Project Manager EMEA, Production](https://jobs.ashbyhq.com/lilt-production/425d28d3-2748-4f08-b79d-53cdc2a9d4b7) | Lilt Production |  | \$15-18 / hour | Dec 24 |
-| [Project Manager, Production, PST working hours](https://jobs.ashbyhq.com/lilt-production/a4d5b745-472c-43a5-aa55-eaca958cf0de) | Lilt Production | USA | \$15-18 / hour | Dec 24 |
-| [Disputes Expert](https://job-boards.greenhouse.io/monzo/jobs/8405454) | Monzo | UK |  | Dec 24 |
-| [Emerging Enterprise Executive II](https://jobs.ashbyhq.com/uipath/d0d6469b-cb96-4d03-85d6-883b2ff2510d) | Uipath | India |  | Dec 24 |
-| [Don't See Your Role? Introduce Yourself](https://jobs.ashbyhq.com/lumbermanufactory/dccd2f9f-af72-4b1b-8577-d03817881e52) | Lumbermanufactory | USA |  | Dec 24 |
-| [Head of Research &amp; Development](https://job-boards.greenhouse.io/aegisventures/jobs/4686251006) | Aegis Ventures |  |  | Dec 24 |
-| [Sr. Automation Engineer](https://www.samsara.com/company/careers/roles/8393895?gh_jid=8393895) | Samsara | USA | \$131k-260k | Dec 24 |
-| [Senior Solutions Consultant (Remote)](https://job-boards.greenhouse.io/zengrc/jobs/8508352) | ZenGRC | USA |  | Dec 24 |
-| [Senior Director Commercial Excellence, Canada](https://www.revmed.com/careers-list/?gh_jid=8242562003) | Revolution Medicines | Canada | 218k-273k CAD | Dec 24 |
-| [Sr. Consultant - Smart Buildings](http://www.cannondesign.com/careers/?gh_jid=8999417002) | CannonDesign | USA |  | Dec 24 |
-| [Creative Generalist](https://jobs.ashbyhq.com/vizcom/f8d81022-b76c-44a3-904d-94c2758e475b) | Vizcom | USA |  | Dec 24 |
 
 [Back to tech jobs](README.md) · Made with [ATS Jobs Feed](https://apify.com/hyraxdata/ats-jobs-feed)

@@ -1,25 +1,35 @@
 # Remote jobs, straight from company career pages
 
-**832 remote jobs from 435 companies, posted in the last 7 days.** Updated 2026-12-31.
+**826 remote jobs from 430 companies, posted in the last 7 days.** Updated 2027-01-01.
 
 - Every link goes to the company's own job page: no sign-up, no job board in between.
 - Large staffing agencies and mass-posted ads are left out.
 - Rebuilt daily from public Greenhouse, Lever and Ashby job boards.
   Closed jobs usually drop out at the next update.
 
-**Lists:** tech jobs (this page, 179) · [open to Europe](europe.md) (114) · [sales, marketing, support and other roles](other-roles.md) (653)
+**Lists:** tech jobs (this page, 177) · [open to Europe](europe.md) (114) · [sales, marketing, support and other roles](other-roles.md) (649)
 
 "Where" is where the company hires, as far as the posting says. If it is empty, check the posting.
 
-- [Software engineering](#software-engineering) (89)
-- [Data and AI](#data-and-ai) (27)
-- [DevOps, cloud and security](#devops-cloud-and-security) (30)
-- [Product and design](#product-and-design) (33)
+- [Software engineering](#software-engineering) (90)
+- [Data and AI](#data-and-ai) (25)
+- [DevOps, cloud and security](#devops-cloud-and-security) (34)
+- [Product and design](#product-and-design) (28)
 
 ## Software engineering
 
 | Job | Company | Where | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [Software Engineering Manager, Insurance (Hands-On)](https://jobs.ashbyhq.com/nerdwallet/25b72274-b092-4e12-ac33-835330ed9028) | Nerdwallet | USA | \$160k-294k | Dec 31 |
+| [Software Engineering Manager, Insurance (Hands-On) - Canada](https://jobs.ashbyhq.com/nerdwallet/32a27d0a-2297-4ffc-97b7-48cd71912ef0) | Nerdwallet | Canada | 160k-242k CAD | Dec 31 |
+| [Salesforce Developer](https://genedx.com/careers/openings?gh_jid=4767726005) | GeneDx |  | \$128k-179k | Dec 31 |
+| [Education Content Developer](https://jobs.ashbyhq.com/chainalysis-careers/c3ec3253-fe4e-4f28-b6c7-b5ec2b74dd69) | Chainalysis Careers | UK |  | Dec 31 |
+| [Software Engineer II - Java](https://jobs.ashbyhq.com/meridianlink/45fc3e3a-475c-49d9-ab81-6468b8231eff) | Meridianlink | USA | \$84k-133k | Dec 31 |
+| [Staff Software Engineer, Data Governance (US)](https://jobs.ashbyhq.com/trm-labs/547014c6-86c0-4e3c-b817-2eb8f3621eae) | Trm Labs | USA |  | Dec 31 |
+| [Senior Software Engineer, Data Governance (US)](https://jobs.ashbyhq.com/trm-labs/feb81b53-d916-4cb2-b707-7accc85e5e90) | Trm Labs | USA |  | Dec 31 |
+| [QA Engineer](https://job-boards.greenhouse.io/newsweek/jobs/4739365006) | Newsweek | India |  | Dec 31 |
+| [Field Engineering Manager](https://jobs.lever.co/networkconnex/00c703e5-ef94-44ce-b5fb-3fe8872eb21e) | Networkconnex | USA | \$135k-175k | Dec 31 |
+| [Lead Software Developer](https://job-boards.greenhouse.io/numerix/jobs/5522117008) | Numerix | India |  | Dec 31 |
 | [Enterprise Solutions Engineer - US, Remote](https://jobs.ashbyhq.com/dash0/e15212a7-42db-4107-a35b-9075c48b5de3) | Dash0 | USA | \$180k-240k | Dec 31 |
 | [Senior Product Engineer, Discourse Graphs](https://jobs.ashbyhq.com/astera/6fa7a859-2bdd-4d29-aad0-0004c9caee2d) | Astera | USA | \$120k-215k | Dec 31 |
 | [Fullstack Software Engineer](https://job-boards.greenhouse.io/cardata/jobs/4572985009) | Cardata | Canada |  | Dec 30 |
@@ -100,20 +110,14 @@
 | [Senior Software Engineer, Database Query Performance (SmithDB)](https://jobs.ashbyhq.com/langchain/f7ac2b20-e069-420c-89a3-3e17efe1483b) | Langchain | UK |  | Dec 27 |
 | [Founding Software Engineer](https://jobs.ashbyhq.com/neuroscale/3429ea22-6e60-4e7d-8e78-f7d6f708c995) | Neuroscale |  | \$150k-200k | Dec 27 |
 | [Technical Support Engineer, APAC](https://www.jamf.com/about/careers/jobs/?gh_jid=6299950004&gh_jid=6299950004) | Jamf | Australia |  | Dec 26 |
-| [Solutions Architect (SMB)](https://job-boards.greenhouse.io/gitlab/jobs/8997945002) | GitLab | USA | \$113k-159k | Dec 24 |
-| [Senior Solutions Architect (West)](https://job-boards.greenhouse.io/gitlab/jobs/8997893002) | GitLab | USA | \$137k-192k | Dec 24 |
-| [Staff Back End Engineer](https://boards.greenhouse.io/materialbank/jobs/8242539003?gh_jid=8242539003) | Material Bank |  |  | Dec 24 |
-| [Solutions Architect - Financial Services](https://job-boards.greenhouse.io/gitlab/jobs/8995480002) | GitLab | USA | \$113k-159k | Dec 24 |
-| [Senior Ruby on Rails Engineer](https://boards.greenhouse.io/capitaltg/jobs/5336708007?gh_jid=5336708007) | Capital Technology Group | USA |  | Dec 24 |
-| [Senior Software Engineer, Full Stack \| Product Engineering](https://jobs.ashbyhq.com/trm-labs/92d3b3fe-284b-4d68-890f-b5b26b64bd98) | Trm Labs | USA |  | Dec 24 |
-| [Software Engineer II, Backend](https://careers.toasttab.com/jobs?gh_jid=8395672) | Toast | Canada | 95k-145k CAD | Dec 24 |
-| [Senior Software Engineer](https://jobs.ashbyhq.com/paymentology/c0f468ab-5cb9-4c15-8147-697dec0cefaa) | Paymentology | Azerbaijan, Bosnia and Herzegovina, Cyprus +14 |  | Dec 24 |
-| [Senior Software Engineer](https://jobs.ashbyhq.com/overstory/a001fbdb-0ca9-4735-8e31-c1410f200c17) | Overstory | Canada, Switzerland, Denmark +7 |  | Dec 24 |
 
 ## Data and AI
 
 | Job | Company | Where | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [Staff Data Scientist (growth-stage startup)](https://jobs.ashbyhq.com/Jerry.ai/3578d06e-edb9-4817-8aa2-6ad9f26958d0) | Jerry.Ai | USA | \$200k-230k | Dec 31 |
+| [Data Analytics Consultant](https://jobs.ashbyhq.com/meridianlink/eed9da6e-bfb9-443c-a06e-a70c3c3ab8d4) | Meridianlink | USA | \$70k-96k | Dec 31 |
+| [AI Engineer](https://job-boards.greenhouse.io/newsweek/jobs/4739366006) | Newsweek | India |  | Dec 31 |
 | [Senior Data Engineer (Growth Intelligence)](https://jobs.ashbyhq.com/pleo/90e057f2-4f78-4050-94c5-5a3adc18ba29) | Pleo | Denmark, Spain, UK +1 |  | Dec 30 |
 | [Senior Fullstack Data Analyst (Growth Intelligence)](https://jobs.ashbyhq.com/pleo/f487b354-51df-4e79-946f-ed598fd7d656) | Pleo | Denmark, Spain, UK +1 |  | Dec 30 |
 | [Senior Data Engineer (TypeScript) - Real Estate - Brazil](https://jobs.ashbyhq.com/truelogic/0ff8e76b-30c1-4a3e-8ae5-698ba76979c7) | Truelogic | Brazil |  | Dec 30 |
@@ -133,19 +137,20 @@
 | [Data Analytics Technical Lead](https://jobs.ashbyhq.com/allwyn-corp/57eda929-2d1a-45d0-b10f-4a92c054f2b3) | Allwyn Corp | USA |  | Dec 28 |
 | [Senior Customer AI Engineer - Token Factory](https://careers.nebius.com/?gh_jid=5082350101) | Nebius | USA | \$210k-262k | Dec 28 |
 | [Senior Research Engineer](https://job-boards.greenhouse.io/system/jobs/6307231004) | System | USA |  | Dec 28 |
-| [Staff Data Engineer](https://jobs.ashbyhq.com/gravie/9a04c983-67d0-40e4-b3ea-c76d35a6078c) | Gravie | USA | \$170k-227k | Dec 28 |
+| [Staff Data Engineer](https://jobs.ashbyhq.com/gravie/9a04c983-67d0-40e4-b3ea-c76d35a6078c) | Gravie | USA | \$201k-268k | Dec 28 |
 | [Sr. Data Engineer](https://www.phdata.io/jobs?gh_jid=8154775) | phData | India |  | Dec 28 |
 | [Senior Data Analyst](https://jobs.ashbyhq.com/ruby-labs/9c8fd615-955e-4fe5-b21e-b1afbbf84d6a) | Ruby Labs | Albania, Bosnia and Herzegovina, Bulgaria +21 |  | Dec 25 |
-| [AI Applied Engineer](https://www.harness.io/company/jobs/apply?gh_jid=5336506007&gh_jid=5336506007) | Harness | USA | \$170k-200k | Dec 24 |
-| [Staff Data Scientist (growth-stage startup)](https://jobs.ashbyhq.com/Jerry.ai/16966959-8840-4de2-b04c-b1a8195de1af) | Jerry.Ai | USA | \$200k-230k | Dec 24 |
-| [DevOps/Data Engineer](https://boards.greenhouse.io/capitaltg/jobs/5336720007?gh_jid=5336720007) | Capital Technology Group |  |  | Dec 24 |
-| [Data Analyst](https://jobs.ashbyhq.com/sensor-tower/5f641fab-8d8c-4d65-8bfc-d77307e23421) | Sensor Tower | Poland, Portugal |  | Dec 24 |
-| [Project Manager - Data Science Integrations](https://jobs.ashbyhq.com/constructor/41dda106-9909-4049-9eb6-98e769247530) | Constructor | Germany |  | Dec 24 |
 
 ## DevOps, cloud and security
 
 | Job | Company | Where | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [Infrastructure Software Engineer, Fleet Automation](https://jobs.dropbox.com/listing/8522670?gh_jid=8522670) | Dropbox | USA | \$184k-248k | Dec 31 |
+| [Security Operations Analyst](https://jobs.ashbyhq.com/delinea/8104d923-41fd-42ca-b98a-aad99ba0788b) | Delinea | Philippines |  | Dec 31 |
+| [IT System Administrator](https://jobs.ashbyhq.com/sift/5146a96c-297c-4331-9031-2161b7efd8c8) | Sift | USA |  | Dec 31 |
+| [Senior Cyber Security Consultant, Cyber Resilience](https://jobs.ashbyhq.com/trm-labs/0f3d3e30-5264-4732-bcdb-11e69946f216) | Trm Labs | USA | \$140k-228k | Dec 31 |
+| [Cybersecurity Analyst (Mexico)](https://job-boards.greenhouse.io/dyopath/jobs/4739153006) | DYOPATH |  |  | Dec 31 |
+| [Security Engineering Manager](https://job-boards.greenhouse.io/engine/jobs/8246915003) | Engine | USA | \$191k-225k | Dec 31 |
 | [Senior Infrastructure and Security Engineer](https://jobs.ashbyhq.com/SoLo%20Funds/ed97421c-824a-4c17-892b-bee7f18ad0a2) | Solo Funds | USA | \$75k-190k | Dec 30 |
 | [North America Cloud &amp; Partner Alliances Manager](https://job-boards.greenhouse.io/pingcap/jobs/4566775009) | TiDB | USA |  | Dec 30 |
 | [Senior Security Engineer](https://jobs.ashbyhq.com/HighlightTA/0fa4b9e3-dd72-4c6f-b686-07a486636aca) | Highlightta | USA | \$128k-145k | Dec 30 |
@@ -174,14 +179,20 @@
 | [IT Security Architect II](https://jobs.lever.co/allegiantair/46828d61-1f50-438d-9864-4fc73963c777) | Allegiantair | USA | \$152k-182k | Dec 28 |
 | [SOC Analyst](https://jobs.ashbyhq.com/horizon3ai/e03315b4-1b46-4b70-9c95-a4c548464aa8) | Horizon3Ai | USA |  | Dec 28 |
 | [Senior Cloud Platform Engineer - Control Plane](https://jobs.ashbyhq.com/clickhouse/bce68475-1f05-4e12-93b9-913bc16fc74d) | Clickhouse | USA | \$150k-240k | Dec 27 |
-| [Evergreen - Senior DevSecOps Engineer](https://pluribusdigital.com/join/openings?gh_jid=8240998003) | Pluribus Digital |  |  | Dec 24 |
-| [Software Engineer, Infrastructure &amp; Tooling](https://job-boards.greenhouse.io/tailscale/jobs/4766957005) | Tailscale | USA, Canada | \$163k-204k | Dec 24 |
 
 ## Product and design
 
 | Job | Company | Where | Salary | Posted |
 | --- | --- | --- | --- | --- |
-| [Senior Product Manager, Core Product (5M to 50M users)](https://jobs.ashbyhq.com/Jerry.ai/3612e175-40d9-4b48-b024-07317a68f169) | Jerry.Ai | USA | \$160k-210k | Dec 30 |
+| [Product Manager, Client Services](https://job-boards.greenhouse.io/rvohealth/jobs/4767755005) | RVO Health | USA |  | Dec 31 |
+| [Product Manager, Developer Tools](https://jobs.ashbyhq.com/lumin-digital/bb8fac5c-3b3f-4cb8-b0fe-3c889090e9d7) | Lumin Digital | USA | \$157k-177k | Dec 31 |
+| [Principal Product Manager, Search](https://jobs.lever.co/gettyimages/084d93bd-0bfb-421f-ab4c-d4d5ef02280c) | Gettyimages | USA | \$156k-233k | Dec 31 |
+| [Senior Product Manager, Retention (5M to 50M users)](https://jobs.ashbyhq.com/Jerry.ai/791eb4db-8cbb-4dc7-8f89-ccf47afa6768) | Jerry.Ai | USA | \$160k-210k | Dec 31 |
+| [Senior Product Manager, Core Product (5M to 50M users)](https://jobs.ashbyhq.com/Jerry.ai/bea5d5e5-bfac-4331-a1f8-d50bb7fea980) | Jerry.Ai | USA | \$160k-210k | Dec 31 |
+| [Product Manager II, Core Product](https://jobs.ashbyhq.com/Jerry.ai/97fa671e-c817-4317-b953-d56fde9d6a54) | Jerry.Ai | USA | \$140k-180k | Dec 31 |
+| [Product Manager, Agent Platform](https://jobs.ashbyhq.com/0g/b33ff8c8-b048-44c6-a1ec-4d0f55cbae51) | 0G |  |  | Dec 31 |
+| [Senior UX Designer](https://job-boards.greenhouse.io/precisionaq/jobs/6310238004) | Precision AQ | India |  | Dec 31 |
+| [Senior UX Designer](https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6305351004) | Precision Medicine Group | India |  | Dec 31 |
 | [Product Manager, Messaging](https://jobs.ashbyhq.com/creatoriq/8f095446-aedd-4cf4-9788-adb125677fcf) | Creatoriq | Canada | 120k-150k CAD | Dec 30 |
 | [Director, Product](https://job-boards.greenhouse.io/submittable/jobs/6309718004) | Submittable | USA |  | Dec 30 |
 | [Principal, Visual Design (Enterprise B2B) - US Remote](https://job-boards.greenhouse.io/dept/jobs/8522282) | DEPT® | USA | \$96k-130k | Dec 30 |
@@ -201,19 +212,6 @@
 | [Senior Product Manager](https://job-boards.greenhouse.io/affirm/jobs/8240896003) | Affirm | UK |  | Dec 28 |
 | [Senior Product Manager - Growth](https://jobs.ashbyhq.com/Nivoda/7699acde-d3f6-4add-96d1-6f3b8299a1fe) | Nivoda | USA |  | Dec 28 |
 | [Senior Product Designer- Brand Experience](https://jobs.lever.co/spreetail/59af6578-8c47-4d36-9515-bfb52119c3bc) | Spreetail | India |  | Dec 28 |
-| [Technical Product Manager, EHR Rules Engine](https://jobs.lever.co/aledade/041cb5c4-80b9-4d2a-ad9c-fde11aed6779) | Aledade | USA | \$139k-180k | Dec 24 |
-| [Senior Designer – Denim](https://job-boards.greenhouse.io/comfrt/jobs/4568791009) | Comfrt |  |  | Dec 24 |
-| [Principal Technical Product Manager, Clinical Decision Support](https://jobs.lever.co/aledade/e26492c8-4c76-4be7-9345-767955c78ad4) | Aledade | USA | \$195k-240k | Dec 24 |
-| [Apparel Technical Designer - Denim](https://job-boards.greenhouse.io/comfrt/jobs/4568787009) | Comfrt |  |  | Dec 24 |
-| [Senior Technical Product Manager, Patient Identity Management](https://jobs.lever.co/aledade/03b17792-9b06-4eae-b878-68aa5cb82b17) | Aledade | USA | \$162k-210k | Dec 24 |
-| [Senior Product Manager – Pet Apparel &amp; Supplies](https://job-boards.greenhouse.io/comfrt/jobs/4568740009) | Comfrt |  |  | Dec 24 |
-| [Product Director – Home](https://job-boards.greenhouse.io/comfrt/jobs/4568703009) | Comfrt |  |  | Dec 24 |
-| [Senior Product Manager, Retention (5M to 50M users)](https://jobs.ashbyhq.com/Jerry.ai/e567cdf8-5348-403a-a5d7-8e7ff07db73f) | Jerry.Ai | USA | \$160k-210k | Dec 24 |
-| [Product Manager II, Core Product](https://jobs.ashbyhq.com/Jerry.ai/471af484-8386-4a80-8028-ae3d52ba8025) | Jerry.Ai | USA | \$140k-180k | Dec 24 |
-| [Technical Product Manager, Data Acquisition &amp; Egress](https://jobs.lever.co/aledade/ba9ff8b4-d3c8-46f8-9e41-c7d5b4e167e3) | Aledade | USA | \$139k-180k | Dec 24 |
-| [Sr. Product Manager - Revenue Cycle Management](https://jobs.lever.co/pointclickcare/14d2d397-7f85-4771-91d8-ce761919262e) | Pointclickcare | USA | \$132k-166k | Dec 24 |
-| [Product Manager, Global Stocks Product Manager, Global Stocks (APAC)](https://job-boards.greenhouse.io/alpaca/jobs/6295605004) | Alpaca | APAC |  | Dec 24 |
-| [Interaction Designer](https://jobs.ashbyhq.com/vizcom/a4cc3be7-f9bc-4d65-a39f-da84e2eae2b6) | Vizcom | USA |  | Dec 24 |
 
 ## About this list
 
