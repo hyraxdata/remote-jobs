@@ -1,13 +1,13 @@
 # Remote jobs open to Europe
 
-114 jobs posted in the last 7 days in European countries, the EU, EMEA or worldwide. Updated 2027-01-01.
+111 jobs posted in the last 7 days in European countries, the EU, EMEA or worldwide. Updated 2027-01-02.
 
 - [Software engineering](#software-engineering) (19)
-- [Data and AI](#data-and-ai) (3)
+- [Data and AI](#data-and-ai) (2)
 - [DevOps, cloud and security](#devops-cloud-and-security) (2)
 - [Product and design](#product-and-design) (5)
 - [Sales, marketing and support](#sales-marketing-and-support) (30)
-- [Other roles](#other-roles) (55)
+- [Other roles](#other-roles) (53)
 
 ## Software engineering
 
@@ -39,7 +39,6 @@
 | --- | --- | --- | --- | --- |
 | [Senior Data Engineer (Growth Intelligence)](https://jobs.ashbyhq.com/pleo/90e057f2-4f78-4050-94c5-5a3adc18ba29) | Pleo | Denmark, Spain, UK +1 |  | Dec 30 |
 | [Senior Fullstack Data Analyst (Growth Intelligence)](https://jobs.ashbyhq.com/pleo/f487b354-51df-4e79-946f-ed598fd7d656) | Pleo | Denmark, Spain, UK +1 |  | Dec 30 |
-| [Senior Data Analyst](https://jobs.ashbyhq.com/ruby-labs/9c8fd615-955e-4fe5-b21e-b1afbbf84d6a) | Ruby Labs | Albania, Bosnia and Herzegovina, Bulgaria +21 |  | Dec 25 |
 
 ## DevOps, cloud and security
 
@@ -150,7 +149,5 @@
 | [Senior Management &amp; Technology Consultant (AI-focus) - Polizei / Bundeswehr](https://job-boards.greenhouse.io/celonis/jobs/8243584003?gh_jid=8243584003) | Celonis | Germany |  | Dec 27 |
 | [Senior Digital Transformation &amp; Process Optimisation Consultant - Polizei / Bundeswehr](https://job-boards.greenhouse.io/celonis/jobs/8243582003?gh_jid=8243582003) | Celonis | Germany |  | Dec 27 |
 | [Junior Financial Controller](https://jobs.ashbyhq.com/Nivoda/dcc2275b-b727-4087-b800-36a307b9c3a6) | Nivoda | Spain, UK, Sweden |  | Dec 26 |
-| [Senior AI Creative Producer](https://jobs.ashbyhq.com/ruby-labs/856eef4a-f1ac-49d2-8e2c-9509f70b9c51) | Ruby Labs | Albania, Bosnia and Herzegovina, Bulgaria +21 |  | Dec 25 |
-| [User Acquisition Manager](https://jobs.ashbyhq.com/universe/5153c6ca-95f8-48a1-b55e-1fe5c6f3c694) | Universe | Poland, Ukraine |  | Dec 25 |
 
 [Back to tech jobs](README.md) · Made with [ATS Jobs Feed](https://apify.com/hyraxdata/ats-jobs-feed)

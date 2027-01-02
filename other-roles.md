@@ -1,14 +1,16 @@
 # Remote jobs in sales, marketing, support and other roles
 
-649 jobs posted in the last 7 days. Updated 2027-01-01.
+652 jobs posted in the last 7 days. Updated 2027-01-02.
 
 - [Sales, marketing and support](#sales-marketing-and-support) (210)
-- [Other roles](#other-roles) (439)
+- [Other roles](#other-roles) (442)
 
 ## Sales, marketing and support
 
 | Job | Company | Where | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [Strategic Growth Manager (Account Executive)](https://jobs.ashbyhq.com/savvy/d77fb747-d092-4d5d-bdbe-689b3143d93f) | Savvy | USA | \$200k-285k | Jan 2 |
+| [Senior Business Development Representative](https://jobs.ashbyhq.com/savvy/f6d47ba3-040e-45b2-9996-e98791dd0426) | Savvy | USA | \$90k-120k | Jan 2 |
 | [Manager, Inside Sales Representative](https://job-boards.greenhouse.io/soci/jobs/6306475004) | SOCi | USA |  | Jan 1 |
 | [Join our Talent Pool for Future Opportunities with Pushpay!](https://job-boards.greenhouse.io/pushpay/jobs/8523461) | Pushpay | USA |  | Dec 31 |
 | [Account Director, Channel Sales (France &amp; Germany)](https://technologyadvice.com/careers/opportunities/6296621004?gh_jid=6296621004) | TechnologyAdvice | UK | €70k-107k | Dec 31 |
@@ -74,8 +76,6 @@
 | [Enterprise Account Director, West](https://job-boards.greenhouse.io/cobaltio/jobs/8999709002) | Cobalt | USA |  | Dec 30 |
 | [Mid-Enterprise Account Executive, Las Vegas](https://jobs.ashbyhq.com/horizon3ai/41690bdd-c8c8-4fa2-b08e-f2b10f0c6301) | Horizon3Ai | USA |  | Dec 30 |
 | [Customer Support Specialist](https://job-boards.greenhouse.io/everway/jobs/4735466006) | Everway | USA |  | Dec 30 |
-| [Strategic Growth Manager (Account Executive)](https://jobs.ashbyhq.com/savvy/d77fb747-d092-4d5d-bdbe-689b3143d93f) | Savvy | USA | \$200k-285k | Dec 30 |
-| [Senior Business Development Representative](https://jobs.ashbyhq.com/savvy/f6d47ba3-040e-45b2-9996-e98791dd0426) | Savvy | USA | \$90k-120k | Dec 30 |
 | [Sales Development Representative, Legal Solutions](https://job-boards.greenhouse.io/mitratech/jobs/8507119) | Mitratech | USA |  | Dec 30 |
 | [Director, Mid-Enterprise Sales, Atlanta](https://jobs.ashbyhq.com/horizon3ai/20515a36-79ef-46a6-bab8-d2caf9fff009) | Horizon3Ai | USA |  | Dec 30 |
 | [Group Account Director, Client Services](https://job-boards.greenhouse.io/impiricus/jobs/5510354008) | Impiricus |  |  | Dec 30 |
@@ -224,6 +224,21 @@
 
 | Job | Company | Where | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [Strategy &amp; Operations Manager - Brokerage](https://jobs.ashbyhq.com/savvy/02899bee-0645-44d9-9ab6-15acf945ff68) | Savvy | USA | \$117k-131k | Jan 2 |
+| [Sr. Client Transition Specialist](https://jobs.ashbyhq.com/savvy/3aca9c3a-d4b5-43b0-8947-7d42087ed0a1) | Savvy | USA |  | Jan 2 |
+| [Senior Client Associate (West Coast)](https://jobs.ashbyhq.com/savvy/73ef2323-ba19-453c-a2c7-15eedf053cb9) | Savvy | USA | \$70k-75k | Jan 2 |
+| [Senior Client Associate](https://jobs.ashbyhq.com/savvy/20f40b25-3250-4f74-a988-8759aa1326df) | Savvy | USA | \$70k-80k | Jan 2 |
+| [Principal Wealth Advisor](https://jobs.ashbyhq.com/savvy/bee1b909-e452-4fa5-ab7f-2f74a1087f7b) | Savvy | USA | \$200k-1000k | Jan 2 |
+| [People Operations Coordinator](https://jobs.ashbyhq.com/Vultr/5f35eae9-c900-4c5e-9cd0-2340be89afad) | Vultr | India |  | Jan 1 |
+| [Director, Strategic Growth](https://jobs.ashbyhq.com/savvy/d82be631-2069-498f-b7ca-b61ec58752dd) | Savvy | USA | \$300k-350k | Jan 1 |
+| [Client Transition Specialist](https://jobs.ashbyhq.com/savvy/4cb891b2-9cb6-4e36-a58b-bb1530a98334) | Savvy | USA | \$80k-90k | Jan 1 |
+| [Client Service Manager](https://jobs.ashbyhq.com/savvy/502d37f3-a290-451a-b086-c630b9ab70ec) | Savvy | USA | \$80k-90k | Jan 1 |
+| [Field Enablement Specialist \| Housing](https://jobs.ashbyhq.com/EliseAI/0e3aa26e-a6cd-4134-9cdd-9fa9c328ed7d) | Eliseai | USA |  | Jan 1 |
+| [Accounts Payable Professionals: Review Realistic Invoice Scenarios](https://jobs.ashbyhq.com/terac/2b809a2e-8045-4a29-9e0a-59e3f5c4fce0) | Terac | India |  | Jan 1 |
+| [Sourcing Professionals: Evaluate Category Management Scenarios](https://jobs.ashbyhq.com/terac/865f18f4-0a73-49b0-8466-607133965a83) | Terac | India |  | Jan 1 |
+| [Audit Professionals: Paid Review of Financial Controls](https://jobs.ashbyhq.com/terac/b54e2513-d9c5-4620-85f6-4e87dcc401d2) | Terac | India |  | Jan 1 |
+| [Manufacturing Procurement Professionals: Feedback on Purchasing Scenarios](https://jobs.ashbyhq.com/terac/e8827b93-2ea6-40a6-86ec-b8fa882de06c) | Terac | USA |  | Jan 1 |
+| [Implementation Specialist, Forms](https://jobs.ashbyhq.com/weave/6c360605-92c6-479d-a434-585ca621093d) | Weave | India |  | Jan 1 |
 | [Senior Food Safety &amp; Supplier Qualification Manager](https://thrivemarketjobs.com/job_posting.html?id=4573839009&gh_jid=4573839009) | Thrive Market |  |  | Jan 1 |
 | [Market President, California](https://job-boards.greenhouse.io/habitathealth/jobs/5522442008) | Habitat Health | USA |  | Dec 31 |
 | [Amazon Operator (temporary/contract)](https://jobs.ashbyhq.com/BIOptimizers/5d9e7431-a646-4336-a5d9-49ad5ac4001a) | Bioptimizers | USA | \$80k-100k | Dec 31 |
@@ -361,18 +376,10 @@
 | [Group Therapist – Flexible Schedule](https://job-boards.greenhouse.io/steadfasthealth/jobs/5521831008) | Steadfast Health | USA |  | Dec 30 |
 | [Legal Engineer, Product Specialist - Remote (Bentonville, AR)](https://jobs.ashbyhq.com/harvey/42937ad1-06d5-46ec-999a-cb7b1fe7752a) | Harvey | USA | \$275k-320k | Dec 30 |
 | [Virtual Registered Dietitian (Part-Time)](https://job-boards.greenhouse.io/amaehealth/jobs/4568024009) | Amae Health | USA |  | Dec 30 |
-| [Strategy &amp; Operations Manager - Brokerage](https://jobs.ashbyhq.com/savvy/02899bee-0645-44d9-9ab6-15acf945ff68) | Savvy | USA | \$117k-131k | Dec 30 |
-| [Sr. Client Transition Specialist](https://jobs.ashbyhq.com/savvy/3aca9c3a-d4b5-43b0-8947-7d42087ed0a1) | Savvy | USA |  | Dec 30 |
 | [Agency Consultant](https://job-boards.greenhouse.io/horacemannservicecorporation/jobs/6307880004) | Horace Mann |  |  | Dec 30 |
-| [Senior Client Associate (West Coast)](https://jobs.ashbyhq.com/savvy/73ef2323-ba19-453c-a2c7-15eedf053cb9) | Savvy | USA | \$70k-75k | Dec 30 |
-| [Senior Client Associate](https://jobs.ashbyhq.com/savvy/20f40b25-3250-4f74-a988-8759aa1326df) | Savvy | USA | \$70k-80k | Dec 30 |
 | [Principal, Art Direction (Enterprise B2B) - US Remote](https://job-boards.greenhouse.io/dept/jobs/8522291) | DEPT® | USA | \$85k-125k | Dec 30 |
-| [Principal Wealth Advisor](https://jobs.ashbyhq.com/savvy/bee1b909-e452-4fa5-ab7f-2f74a1087f7b) | Savvy | USA | \$200k-1000k | Dec 30 |
 | [Land Solutions, Project Coordinator](https://job-boards.greenhouse.io/atwellgroup/jobs/5340822007) | Atwell, LLC |  | \$32-38 / hour | Dec 30 |
-| [Director, Strategic Growth](https://jobs.ashbyhq.com/savvy/d82be631-2069-498f-b7ca-b61ec58752dd) | Savvy | USA | \$300k-350k | Dec 30 |
-| [Client Transition Specialist](https://jobs.ashbyhq.com/savvy/4cb891b2-9cb6-4e36-a58b-bb1530a98334) | Savvy | USA | \$80k-90k | Dec 30 |
 | [Copy of Licensed Mental Health Counselor, Diagnotic Privilege (LMHC-D) - Remote](https://jobs.ashbyhq.com/bravehealth/89e3670e-4999-446e-b8c7-c93bfade72d1) | Bravehealth | USA | \$80k-89k | Dec 30 |
-| [Client Service Manager](https://jobs.ashbyhq.com/savvy/502d37f3-a290-451a-b086-c630b9ab70ec) | Savvy | USA | \$80k-90k | Dec 30 |
 | [Licensed Clinical Social Worker (LCSW) - Remote](https://jobs.ashbyhq.com/bravehealth/6ebc2d28-a75d-4195-b8cc-53b8c0d00331) | Bravehealth | USA | \$80k-89k | Dec 30 |
 | [Quality Assurance Supervisor](https://job-boards.greenhouse.io/careerteam/jobs/4767603005) | Career Team | USA |  | Dec 30 |
 | [Associate Director, Art Direction (ABM) - US Remote](https://job-boards.greenhouse.io/dept/jobs/8522285) | DEPT® | USA | \$123k-150k | Dec 30 |
@@ -454,7 +461,6 @@
 | [People Business Partner - Operations](https://job-boards.greenhouse.io/midihealth/jobs/4767476005) | Midi Health |  |  | Dec 29 |
 | [Account Coordinator, Paid Search](https://job-boards.greenhouse.io/dept/jobs/8521558) | DEPT® | USA | \$49k-60k | Dec 29 |
 | [Principal, AI and Data Enablement](https://job-boards.greenhouse.io/welbehealth/jobs/8999370002) | WelbeHealth | USA | \$145k-192k | Dec 29 |
-| [Health Information Specialist II](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5512883008) | Datavant | USA | \$16-20 / hour | Dec 29 |
 | [Insider Threat Investigator](https://boards.greenhouse.io/robinhood/jobs/8521259?t=gh_src=&gh_jid=8521259) | Robinhood | USA | \$140k-165k | Dec 29 |
 | [SAP HCM/Payroll Custom Development Functional Design &amp; Testing Consultant](https://boards.greenhouse.io/accenturefederalservices/jobs/4739157006?gh_jid=4739157006) | Accenture Federal Services | USA | \$92k-179k | Dec 29 |
 | [Data Governance Specialist/PM](https://jobs.ashbyhq.com/allwyn-corp/aee32a72-4f15-4cac-b44b-678f8ac78132) | Allwyn Corp | USA |  | Dec 29 |
@@ -529,7 +535,7 @@
 | [Global Healthcare Industry Lead](https://jobs.ashbyhq.com/ElevenLabs/0a4415c0-d16e-4ae2-9e65-1c77f9dbdedf) | Elevenlabs | USA |  | Dec 29 |
 | [Global Banking &amp; Financial Services Industry Lead](https://jobs.ashbyhq.com/ElevenLabs/8087977b-f97b-489e-b144-c9444e3d04ad) | Elevenlabs | USA |  | Dec 29 |
 | [Abogado/a Migratorio/a: sé parte del inicio de Immiland en Venezuela](https://jobs.lever.co/immiland-canada-inc/17e18c4b-fe3d-4c20-8313-1051a2e68962) | Immiland Canada Inc | Venezuela |  | Dec 29 |
-| [Program Manager, GTM Enablement Onboarding &amp; Content](https://jobs.dropbox.com/listing/8494956?gh_jid=8494956) | Dropbox | USA, Canada | \$138k-187k | Dec 29 |
+| [Program Manager, GTM Enablement Onboarding &amp; Content](https://jobs.dropbox.com/listing/8494956?gh_jid=8494956) | Dropbox | USA, Canada | \$142k-192k | Dec 29 |
 | [Salesforce Operations Specialist - French Speaking - full remote possible](https://jobs.ashbyhq.com/pennylane/3bb7be23-b929-427e-9fbf-9f5c42979fce) | Pennylane | France |  | Dec 29 |
 | [Forward Deployed Strategist](https://www.phdata.io/jobs?gh_jid=8506584) | phData | USA |  | Dec 29 |
 | [Auto Claims Specialist](https://jobs.ashbyhq.com/Revecore/a0bfbc99-6b4d-4f31-ac3e-439f87b891b2) | Revecore | USA |  | Dec 29 |
@@ -660,8 +666,5 @@
 | [Territory Manager (Eastern Washington)](https://jobs.ashbyhq.com/halter/e5f1548e-6dfa-4607-95f3-d96b60be1242) | Halter | USA | \$140k-165k | Dec 26 |
 | [Psychotherapist](https://job-boards.greenhouse.io/blueskytelepsych/jobs/5337445007) | BlueSky Telepsych | USA | \$65-70 / hour | Dec 26 |
 | [Practice Test Content Editor, Math (Contract)](https://job-boards.greenhouse.io/studycontractors/jobs/5520226008) | Study.com C | India, Philippines |  | Dec 26 |
-| [Senior AI Creative Producer](https://jobs.ashbyhq.com/ruby-labs/856eef4a-f1ac-49d2-8e2c-9509f70b9c51) | Ruby Labs | Albania, Bosnia and Herzegovina, Bulgaria +21 |  | Dec 25 |
-| [User Acquisition Manager](https://jobs.ashbyhq.com/universe/5153c6ca-95f8-48a1-b55e-1fe5c6f3c694) | Universe | Poland, Ukraine |  | Dec 25 |
-| [Senior Counsel](https://job-boards.greenhouse.io/tysonmendesllp/jobs/5520202008) | Tyson &amp; Mendes LLP | USA | \$160k-190k | Dec 25 |
 
 [Back to tech jobs](README.md) · Made with [ATS Jobs Feed](https://apify.com/hyraxdata/ats-jobs-feed)

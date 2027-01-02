@@ -1,25 +1,26 @@
 # Remote jobs, straight from company career pages
 
-**826 remote jobs from 430 companies, posted in the last 7 days.** Updated 2027-01-01.
+**829 remote jobs from 431 companies, posted in the last 7 days.** Updated 2027-01-02.
 
 - Every link goes to the company's own job page: no sign-up, no job board in between.
 - Large staffing agencies and mass-posted ads are left out.
 - Rebuilt daily from public Greenhouse, Lever and Ashby job boards.
   Closed jobs usually drop out at the next update.
 
-**Lists:** tech jobs (this page, 177) · [open to Europe](europe.md) (114) · [sales, marketing, support and other roles](other-roles.md) (649)
+**Lists:** tech jobs (this page, 177) · [open to Europe](europe.md) (111) · [sales, marketing, support and other roles](other-roles.md) (652)
 
 "Where" is where the company hires, as far as the posting says. If it is empty, check the posting.
 
 - [Software engineering](#software-engineering) (90)
-- [Data and AI](#data-and-ai) (25)
+- [Data and AI](#data-and-ai) (24)
 - [DevOps, cloud and security](#devops-cloud-and-security) (34)
-- [Product and design](#product-and-design) (28)
+- [Product and design](#product-and-design) (29)
 
 ## Software engineering
 
 | Job | Company | Where | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [Advisor Solutions Architect](https://jobs.ashbyhq.com/savvy/128e9bdc-0909-486b-bd35-0ea9d3e24429) | Savvy | USA | \$210k-240k | Jan 1 |
 | [Software Engineering Manager, Insurance (Hands-On)](https://jobs.ashbyhq.com/nerdwallet/25b72274-b092-4e12-ac33-835330ed9028) | Nerdwallet | USA | \$160k-294k | Dec 31 |
 | [Software Engineering Manager, Insurance (Hands-On) - Canada](https://jobs.ashbyhq.com/nerdwallet/32a27d0a-2297-4ffc-97b7-48cd71912ef0) | Nerdwallet | Canada | 160k-242k CAD | Dec 31 |
 | [Salesforce Developer](https://genedx.com/careers/openings?gh_jid=4767726005) | GeneDx |  | \$128k-179k | Dec 31 |
@@ -41,7 +42,6 @@
 | [\[Job - 32977\] Senior Data Developer, Brazil](https://jobs.lever.co/ciandt/bfcdf33a-8e17-4789-8c37-581d35711a66) | Ciandt | Brazil |  | Dec 30 |
 | [Sr Solutions Architect](https://job-boards.greenhouse.io/beyondtrust/jobs/8509745) | BeyondTrust | USA |  | Dec 30 |
 | [Software Engineer, Partner Integrations](https://jobs.ashbyhq.com/horizon3ai/17176038-68a7-458d-a5ed-17ed3b883060) | Horizon3Ai | USA |  | Dec 30 |
-| [Advisor Solutions Architect](https://jobs.ashbyhq.com/savvy/128e9bdc-0909-486b-bd35-0ea9d3e24429) | Savvy | USA | \$210k-240k | Dec 30 |
 | [Senior QA Automation Engineer - Consumer](https://jobs.ashbyhq.com/kraken.com/da9e1aff-3fda-4619-9e59-bbb11702de03) | Kraken.Com | Argentina, Brazil, Chile +13 |  | Dec 30 |
 | [Developer Relations Manager - West](https://jobs.ashbyhq.com/StandardBots/c4a37503-676f-4b4f-93bc-5ef09abaa768) | Standardbots | USA |  | Dec 30 |
 | [Sr. Pega Developer](https://boards.greenhouse.io/accenturefederalservices/jobs/4739241006?gh_jid=4739241006) | Accenture Federal Services | USA | \$119k-225k | Dec 30 |
@@ -139,13 +139,12 @@
 | [Senior Research Engineer](https://job-boards.greenhouse.io/system/jobs/6307231004) | System | USA |  | Dec 28 |
 | [Staff Data Engineer](https://jobs.ashbyhq.com/gravie/9a04c983-67d0-40e4-b3ea-c76d35a6078c) | Gravie | USA | \$201k-268k | Dec 28 |
 | [Sr. Data Engineer](https://www.phdata.io/jobs?gh_jid=8154775) | phData | India |  | Dec 28 |
-| [Senior Data Analyst](https://jobs.ashbyhq.com/ruby-labs/9c8fd615-955e-4fe5-b21e-b1afbbf84d6a) | Ruby Labs | Albania, Bosnia and Herzegovina, Bulgaria +21 |  | Dec 25 |
 
 ## DevOps, cloud and security
 
 | Job | Company | Where | Salary | Posted |
 | --- | --- | --- | --- | --- |
-| [Infrastructure Software Engineer, Fleet Automation](https://jobs.dropbox.com/listing/8522670?gh_jid=8522670) | Dropbox | USA | \$184k-248k | Dec 31 |
+| [Infrastructure Software Engineer, Fleet Automation](https://jobs.dropbox.com/listing/8522670?gh_jid=8522670) | Dropbox | USA | \$189k-256k | Dec 31 |
 | [Security Operations Analyst](https://jobs.ashbyhq.com/delinea/8104d923-41fd-42ca-b98a-aad99ba0788b) | Delinea | Philippines |  | Dec 31 |
 | [IT System Administrator](https://jobs.ashbyhq.com/sift/5146a96c-297c-4331-9031-2161b7efd8c8) | Sift | USA |  | Dec 31 |
 | [Senior Cyber Security Consultant, Cyber Resilience](https://jobs.ashbyhq.com/trm-labs/0f3d3e30-5264-4732-bcdb-11e69946f216) | Trm Labs | USA | \$140k-228k | Dec 31 |
@@ -184,6 +183,7 @@
 
 | Job | Company | Where | Salary | Posted |
 | --- | --- | --- | --- | --- |
+| [Staff Product Manager, Connectors](https://jobs.ashbyhq.com/clickhouse/a4efab7c-64d1-43d8-a194-02c5d89d2b56) | Clickhouse | USA | \$200k-290k | Jan 1 |
 | [Product Manager, Client Services](https://job-boards.greenhouse.io/rvohealth/jobs/4767755005) | RVO Health | USA |  | Dec 31 |
 | [Product Manager, Developer Tools](https://jobs.ashbyhq.com/lumin-digital/bb8fac5c-3b3f-4cb8-b0fe-3c889090e9d7) | Lumin Digital | USA | \$157k-177k | Dec 31 |
 | [Principal Product Manager, Search](https://jobs.lever.co/gettyimages/084d93bd-0bfb-421f-ab4c-d4d5ef02280c) | Gettyimages | USA | \$156k-233k | Dec 31 |
